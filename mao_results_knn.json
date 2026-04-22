@@ -1,0 +1,19 @@
+{
+  "dataset": "MAO",
+  "descriptor": "PaDEL",
+  "classifier": "KNN",
+  "results": [
+    {
+      "run": 1,
+      "accuracy": 0.7676348547717842,
+      "n_features": 15,
+      "runtime_s": 62.84
+    },
+    {
+      "run": 2,
+      "accuracy": 0.7643153526970954,
+      "n_features": 20,
+      "runtime_s": 51.87
+    }
+  ]
+}

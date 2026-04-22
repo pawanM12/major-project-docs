@@ -1,0 +1,92 @@
+{
+  "dataset": "MAO",
+  "classifier_fitness": "SVM-RBF",
+  "note": "Pilot run \u2014 comparable to CHHO-CS 2020, HHO-SVM 2020, bmRSO 2023",
+  "n_runs": 3,
+  "n_compounds": 1206,
+  "n_features_total": 1284,
+  "dim_ratio": 1.064676616915423,
+  "mean_accuracy": 0.7448784335242276,
+  "std_accuracy": 0.014492651679945671,
+  "best_accuracy": 0.7603683001268818,
+  "mean_features": 31.666666666666668,
+  "std_features": 5.2493385826745405,
+  "feature_reduction_pct": 97.533748701973,
+  "mean_runtime": 733.7380140622457,
+  "classifier_benchmarks": {
+    "SVM": {
+      "accuracy": 0.7603683001268818,
+      "auc": 0.7969548983448307
+    },
+    "RF": {
+      "accuracy": 0.7736291622372347,
+      "auc": 0.8410065910798442
+    },
+    "KNN": {
+      "accuracy": 0.7131134048900929,
+      "auc": 0.7936107506317873
+    }
+  },
+  "top10_descriptors": [
+    [
+      "MDEC-23",
+      3
+    ],
+    [
+      "BCUTse-1l",
+      2
+    ],
+    [
+      "MINaasC",
+      2
+    ],
+    [
+      "GATS4s",
+      2
+    ],
+    [
+      "VE2_Dzi",
+      2
+    ],
+    [
+      "PEOE_VSA12",
+      2
+    ],
+    [
+      "PEOE_VSA3",
+      2
+    ],
+    [
+      "NaaO",
+      2
+    ],
+    [
+      "BCUTare-1h",
+      1
+    ],
+    [
+      "nG12FRing",
+      1
+    ]
+  ],
+  "per_run": [
+    {
+      "run": 1,
+      "accuracy": 0.7603683001268818,
+      "feature_count": 27,
+      "runtime": 915.1188652515411
+    },
+    {
+      "run": 2,
+      "accuracy": 0.725510099104969,
+      "feature_count": 39,
+      "runtime": 791.306627035141
+    },
+    {
+      "run": 3,
+      "accuracy": 0.748756901340832,
+      "feature_count": 29,
+      "runtime": 494.78854990005493
+    }
+  ]
+}

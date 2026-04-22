@@ -1,0 +1,141 @@
+{
+  "dataset": "ChEMBL EGFR",
+  "n_runs": 5,
+  "n_compounds": 10196,
+  "n_features_total": 1338,
+  "mean_accuracy": 0.7947437709757763,
+  "std_accuracy": 0.0029541355890398122,
+  "mean_features": 11.8,
+  "std_features": 2.315167380558045,
+  "feature_reduction_pct": 99.11808669656203,
+  "mean_runtime": 1093.4630562305451,
+  "kuncheva_stability_index": 0.2559660066942618,
+  "classifier_benchmarks": {
+    "KNN": {
+      "accuracy": 0.7984514227466366,
+      "auc": 0.7799679061471272
+    },
+    "SVM": {
+      "accuracy": 0.8086531748550329,
+      "auc": 0.7734077833457482
+    },
+    "RF": {
+      "accuracy": 0.7969801132812125,
+      "auc": 0.8108775235942473
+    }
+  },
+  "top20_descriptors": [
+    [
+      "MDEN-22",
+      5
+    ],
+    [
+      "SaaN",
+      4
+    ],
+    [
+      "SlogP_VSA10",
+      3
+    ],
+    [
+      "PEOE_VSA8",
+      3
+    ],
+    [
+      "Xpc-6d",
+      2
+    ],
+    [
+      "SlogP_VSA5",
+      2
+    ],
+    [
+      "SMR_VSA7",
+      2
+    ],
+    [
+      "ZMIC0",
+      2
+    ],
+    [
+      "MDEC-33",
+      2
+    ],
+    [
+      "SM1_Dzi",
+      1
+    ],
+    [
+      "Xch-7dv",
+      1
+    ],
+    [
+      "SM1_Dzare",
+      1
+    ],
+    [
+      "Xc-3d",
+      1
+    ],
+    [
+      "SLogP",
+      1
+    ],
+    [
+      "GATS1are",
+      1
+    ],
+    [
+      "TopoPSA",
+      1
+    ],
+    [
+      "Xp-7d",
+      1
+    ],
+    [
+      "TpiPC10",
+      1
+    ],
+    [
+      "ATS7p",
+      1
+    ],
+    [
+      "Xch-7d",
+      1
+    ]
+  ],
+  "per_run": [
+    {
+      "run": 1,
+      "accuracy": 0.7964878977584167,
+      "feature_count": 16,
+      "runtime": 919.383798122406
+    },
+    {
+      "run": 2,
+      "accuracy": 0.7896243352662301,
+      "feature_count": 9,
+      "runtime": 1067.2806601524353
+    },
+    {
+      "run": 3,
+      "accuracy": 0.7984514227466366,
+      "feature_count": 12,
+      "runtime": 1080.7327589988708
+    },
+    {
+      "run": 4,
+      "accuracy": 0.7940381194164768,
+      "feature_count": 11,
+      "runtime": 1153.7025558948517
+    },
+    {
+      "run": 5,
+      "accuracy": 0.7951170796911212,
+      "feature_count": 11,
+      "runtime": 1246.2155079841614
+    }
+  ]
+}

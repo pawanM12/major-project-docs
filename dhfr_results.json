@@ -1,0 +1,233 @@
+{
+  "dataset": "DHFR",
+  "n_runs": 20,
+  "n_compounds": 838,
+  "n_features_total": 1276,
+  "high_dimensional": true,
+  "dim_ratio": 1.522673031026253,
+  "mean_accuracy": 0.6350320786997433,
+  "std_accuracy": 0.010361481469528588,
+  "mean_features": 19.65,
+  "std_features": 4.339066719929528,
+  "feature_reduction_pct": 98.46003134796238,
+  "mean_runtime": 82.53386172056199,
+  "kuncheva_stability_index": 0.1675257534406429,
+  "classifier_benchmarks": {
+    "KNN": {
+      "accuracy": 0.6528799543769603,
+      "auc": 0.6362348786484513
+    },
+    "SVM": {
+      "accuracy": 0.5824066153407471,
+      "auc": 0.6223477480357352
+    },
+    "RF": {
+      "accuracy": 0.5477544910179641,
+      "auc": 0.5720674134519436
+    }
+  },
+  "top20_descriptors": [
+    [
+      "BCUTdv-1l",
+      14
+    ],
+    [
+      "BCUTs-1l",
+      13
+    ],
+    [
+      "PEOE_VSA10",
+      11
+    ],
+    [
+      "JGI9",
+      10
+    ],
+    [
+      "AATSC2Z",
+      10
+    ],
+    [
+      "BCUTse-1h",
+      9
+    ],
+    [
+      "Xch-6dv",
+      8
+    ],
+    [
+      "Xc-5dv",
+      7
+    ],
+    [
+      "EState_VSA4",
+      6
+    ],
+    [
+      "CIC4",
+      5
+    ],
+    [
+      "CIC5",
+      5
+    ],
+    [
+      "GATS4are",
+      5
+    ],
+    [
+      "BCUTpe-1h",
+      4
+    ],
+    [
+      "MDEC-22",
+      4
+    ],
+    [
+      "ETA_shape_p",
+      4
+    ],
+    [
+      "BIC5",
+      4
+    ],
+    [
+      "piPC6",
+      4
+    ],
+    [
+      "JGI3",
+      4
+    ],
+    [
+      "TSRW10",
+      4
+    ],
+    [
+      "BCUTp-1l",
+      4
+    ]
+  ],
+  "per_run": [
+    {
+      "run": 1,
+      "accuracy": 0.6467636156258911,
+      "feature_count": 13,
+      "runtime": 84.87163782119751
+    },
+    {
+      "run": 2,
+      "accuracy": 0.6241730824066154,
+      "feature_count": 26,
+      "runtime": 73.02467107772827
+    },
+    {
+      "run": 3,
+      "accuracy": 0.6348873681209011,
+      "feature_count": 12,
+      "runtime": 69.34390306472778
+    },
+    {
+      "run": 4,
+      "accuracy": 0.6373396065012831,
+      "feature_count": 17,
+      "runtime": 67.21163988113403
+    },
+    {
+      "run": 5,
+      "accuracy": 0.6337467921300257,
+      "feature_count": 18,
+      "runtime": 61.95935416221619
+    },
+    {
+      "run": 6,
+      "accuracy": 0.6528799543769603,
+      "feature_count": 17,
+      "runtime": 83.0912127494812
+    },
+    {
+      "run": 7,
+      "accuracy": 0.6241231822070146,
+      "feature_count": 26,
+      "runtime": 95.81595802307129
+    },
+    {
+      "run": 8,
+      "accuracy": 0.6444539492443685,
+      "feature_count": 20,
+      "runtime": 94.25731682777405
+    },
+    {
+      "run": 9,
+      "accuracy": 0.6349443969204448,
+      "feature_count": 21,
+      "runtime": 98.03318619728088
+    },
+    {
+      "run": 10,
+      "accuracy": 0.643291987453664,
+      "feature_count": 23,
+      "runtime": 72.7015380859375
+    },
+    {
+      "run": 11,
+      "accuracy": 0.613366124893071,
+      "feature_count": 16,
+      "runtime": 67.91677594184875
+    },
+    {
+      "run": 12,
+      "accuracy": 0.6229897348160821,
+      "feature_count": 22,
+      "runtime": 52.43878984451294
+    },
+    {
+      "run": 13,
+      "accuracy": 0.6480253778157969,
+      "feature_count": 16,
+      "runtime": 63.506805181503296
+    },
+    {
+      "run": 14,
+      "accuracy": 0.6408468776732249,
+      "feature_count": 26,
+      "runtime": 64.75697803497314
+    },
+    {
+      "run": 15,
+      "accuracy": 0.6480253778157969,
+      "feature_count": 19,
+      "runtime": 63.26577687263489
+    },
+    {
+      "run": 16,
+      "accuracy": 0.6254491017964072,
+      "feature_count": 28,
+      "runtime": 68.54067301750183
+    },
+    {
+      "run": 17,
+      "accuracy": 0.6349087539207299,
+      "feature_count": 18,
+      "runtime": 85.10860800743103
+    },
+    {
+      "run": 18,
+      "accuracy": 0.6241659538066724,
+      "feature_count": 16,
+      "runtime": 163.50122475624084
+    },
+    {
+      "run": 19,
+      "accuracy": 0.6265326489877387,
+      "feature_count": 18,
+      "runtime": 121.51139187812805
+    },
+    {
+      "run": 20,
+      "accuracy": 0.6397276874821785,
+      "feature_count": 21,
+      "runtime": 99.81979298591614
+    }
+  ]
+}

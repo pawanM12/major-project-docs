@@ -1,0 +1,141 @@
+{
+  "dataset": "B3DB",
+  "n_runs": 5,
+  "n_compounds": 7800,
+  "n_features_total": 1328,
+  "mean_accuracy": 0.8431025641025641,
+  "std_accuracy": 0.002590124369061436,
+  "mean_features": 9.4,
+  "std_features": 1.9595917942265424,
+  "feature_reduction_pct": 99.2921686746988,
+  "mean_runtime": 663.2751082420349,
+  "kuncheva_stability_index": 0.0669335351461355,
+  "classifier_benchmarks": {
+    "KNN": {
+      "accuracy": 0.8469230769230769,
+      "auc": 0.8870330941886865
+    },
+    "SVM": {
+      "accuracy": 0.8026923076923076,
+      "auc": 0.8359951052970548
+    },
+    "RF": {
+      "accuracy": 0.8464102564102565,
+      "auc": 0.9371150429329564
+    }
+  },
+  "top20_descriptors": [
+    [
+      "ATSC1pe",
+      3
+    ],
+    [
+      "ATSC0s",
+      2
+    ],
+    [
+      "ATSC1se",
+      2
+    ],
+    [
+      "BCUTare-1h",
+      2
+    ],
+    [
+      "ATS5s",
+      2
+    ],
+    [
+      "ATSC1p",
+      1
+    ],
+    [
+      "BCUTdv-1h",
+      1
+    ],
+    [
+      "ETA_dEpsilon_D",
+      1
+    ],
+    [
+      "Xp-3d",
+      1
+    ],
+    [
+      "ATSC3are",
+      1
+    ],
+    [
+      "GATS1i",
+      1
+    ],
+    [
+      "Xpc-5dv",
+      1
+    ],
+    [
+      "Xpc-6d",
+      1
+    ],
+    [
+      "IC2",
+      1
+    ],
+    [
+      "TopoPSA",
+      1
+    ],
+    [
+      "Vabc",
+      1
+    ],
+    [
+      "SLogP",
+      1
+    ],
+    [
+      "GATS2are",
+      1
+    ],
+    [
+      "ATSC3se",
+      1
+    ],
+    [
+      "GATS3pe",
+      1
+    ]
+  ],
+  "per_run": [
+    {
+      "run": 1,
+      "accuracy": 0.8417948717948718,
+      "feature_count": 9,
+      "runtime": 725.3844270706177
+    },
+    {
+      "run": 2,
+      "accuracy": 0.839102564102564,
+      "feature_count": 6,
+      "runtime": 634.2473220825195
+    },
+    {
+      "run": 3,
+      "accuracy": 0.8435897435897436,
+      "feature_count": 10,
+      "runtime": 648.0549559593201
+    },
+    {
+      "run": 4,
+      "accuracy": 0.8441025641025641,
+      "feature_count": 10,
+      "runtime": 640.850732088089
+    },
+    {
+      "run": 5,
+      "accuracy": 0.8469230769230769,
+      "feature_count": 12,
+      "runtime": 667.8381040096283
+    }
+  ]
+}

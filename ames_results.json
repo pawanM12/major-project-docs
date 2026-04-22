@@ -1,0 +1,141 @@
+{
+  "dataset": "Ames",
+  "n_runs": 5,
+  "n_compounds": 7255,
+  "n_features_total": 1280,
+  "mean_accuracy": 0.7972984148862854,
+  "std_accuracy": 0.003658863685301122,
+  "mean_features": 17.4,
+  "std_features": 2.4166091947189146,
+  "feature_reduction_pct": 98.640625,
+  "mean_runtime": 448.09981341362,
+  "kuncheva_stability_index": 0.15694011099035585,
+  "classifier_benchmarks": {
+    "KNN": {
+      "accuracy": 0.8015161957270849,
+      "auc": 0.8611311741272185
+    },
+    "SVM": {
+      "accuracy": 0.7407305306685046,
+      "auc": 0.8075246636338816
+    },
+    "RF": {
+      "accuracy": 0.8221915920055135,
+      "auc": 0.8971265939183602
+    }
+  },
+  "top20_descriptors": [
+    [
+      "BCUTs-1l",
+      4
+    ],
+    [
+      "MATS1se",
+      4
+    ],
+    [
+      "ATSC1se",
+      2
+    ],
+    [
+      "FilterItLogS",
+      2
+    ],
+    [
+      "AATSC1i",
+      2
+    ],
+    [
+      "ATSC1are",
+      2
+    ],
+    [
+      "GATS1m",
+      2
+    ],
+    [
+      "MIC0",
+      2
+    ],
+    [
+      "MATS1Z",
+      2
+    ],
+    [
+      "AATS1i",
+      2
+    ],
+    [
+      "MATS1m",
+      2
+    ],
+    [
+      "MATS2i",
+      2
+    ],
+    [
+      "PEOE_VSA9",
+      2
+    ],
+    [
+      "AATS0se",
+      2
+    ],
+    [
+      "MATS2se",
+      2
+    ],
+    [
+      "TSRW10",
+      2
+    ],
+    [
+      "TpiPC10",
+      2
+    ],
+    [
+      "AATS1m",
+      1
+    ],
+    [
+      "SlogP_VSA5",
+      1
+    ],
+    [
+      "SlogP_VSA2",
+      1
+    ]
+  ],
+  "per_run": [
+    {
+      "run": 1,
+      "accuracy": 0.791592005513439,
+      "feature_count": 16,
+      "runtime": 528.3096299171448
+    },
+    {
+      "run": 2,
+      "accuracy": 0.8015161957270849,
+      "feature_count": 17,
+      "runtime": 433.89140701293945
+    },
+    {
+      "run": 3,
+      "accuracy": 0.7968297725706408,
+      "feature_count": 15,
+      "runtime": 434.4172887802124
+    },
+    {
+      "run": 4,
+      "accuracy": 0.7955892487939351,
+      "feature_count": 17,
+      "runtime": 431.2971851825714
+    },
+    {
+      "run": 5,
+      "accuracy": 0.8009648518263267,
+      "feature_count": 22,
+      "runtime": 412.58355617523193
+    }
+  ]
+}

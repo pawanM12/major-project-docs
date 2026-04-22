@@ -1,0 +1,64 @@
+{
+  "dataset": "MAO",
+  "classifier_fitness": "SVM-RBF",
+  "beta": 0.99,
+  "gwo_max_iter": 150,
+  "n_runs": 2,
+  "n_compounds": 1206,
+  "n_features_total": 1284,
+  "mean_accuracy": 0.7541167998353966,
+  "std_accuracy": 0.00041150852165561247,
+  "best_accuracy": 0.7545283083570522,
+  "mean_features": 28.0,
+  "feature_reduction_pct": 97.81931464174455,
+  "classifier_benchmarks": {
+    "SVM": {
+      "accuracy": 0.7545283083570522,
+      "auc": 0.7943926872026046
+    },
+    "RF": {
+      "accuracy": 0.7628476389698571,
+      "auc": 0.8403722992509619
+    },
+    "KNN": {
+      "accuracy": 0.7329755495353384,
+      "auc": 0.8008265031987799
+    }
+  },
+  "top5_descriptors": [
+    [
+      "MATS1v",
+      2
+    ],
+    [
+      "MATS2d",
+      2
+    ],
+    [
+      "Xch-4d",
+      1
+    ],
+    [
+      "MATS4p",
+      1
+    ],
+    [
+      "SMR_VSA9",
+      1
+    ]
+  ],
+  "per_run": [
+    {
+      "run": 1,
+      "accuracy": 0.753705291313741,
+      "feature_count": 33,
+      "runtime": 1018.0865759849548
+    },
+    {
+      "run": 2,
+      "accuracy": 0.7545283083570522,
+      "feature_count": 23,
+      "runtime": 1347.4063920974731
+    }
+  ]
+}

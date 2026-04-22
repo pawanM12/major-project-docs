@@ -1,0 +1,14 @@
+# Files exceeding GitHub's 100MB file size limit
+ames_descriptors.csv
+ames_preprocessed.csv
+b3db_descriptors.csv
+b3db_preprocessed.csv
+chembl_egfr_descriptors.csv
+chembl_egfr_preprocessed.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
