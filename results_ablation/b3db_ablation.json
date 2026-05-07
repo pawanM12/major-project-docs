@@ -1,0 +1,40 @@
+{
+  "THDOA_only": {
+    "knn_acc_mean": 0.8538,
+    "knn_acc_std": 0.0032,
+    "rf_auc_mean": 0.9594,
+    "rf_auc_std": 0.0043,
+    "feat_mean": 296.3
+  },
+  "CAMGWO_only": {
+    "knn_acc_mean": 0.8523,
+    "knn_acc_std": 0.0026,
+    "rf_auc_mean": 0.9581,
+    "rf_auc_std": 0.0045,
+    "feat_mean": 104.0
+  },
+  "No_Pruning": {
+    "knn_acc_mean": 0.854,
+    "knn_acc_std": 0.0024,
+    "rf_auc_mean": 0.9572,
+    "rf_auc_std": 0.0048,
+    "feat_mean": 97.3
+  },
+  "Full": {
+    "knn_acc_mean": 0.8563,
+    "knn_acc_std": 0.003,
+    "rf_auc_mean": 0.9573,
+    "rf_auc_std": 0.0051,
+    "feat_mean": 81.8
+  },
+  "wilcoxon_knn_acc": {
+    "full_vs_THDOA_only": 0.0645,
+    "full_vs_CAMGWO_only": 0.0137,
+    "full_vs_No_Pruning": 0.084
+  },
+  "wilcoxon_rf_auc": {
+    "full_vs_THDOA_only": 0.002,
+    "full_vs_CAMGWO_only": 0.2324,
+    "full_vs_No_Pruning": 0.5566
+  }
+}

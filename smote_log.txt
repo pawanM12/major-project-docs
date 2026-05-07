@@ -1,0 +1,713 @@
+
+============================================================
+  THDOA-CAMGWO — FULL RUN WITH SMOTE
+  B3DB + Ames | alpha=0.9 | SMOTE=ON
+  Runs=10 | THDOA=30iters | CAMGWO=30iters
+  Wolves: 3×7=21 total
+  Estimated time: 6-7 hours | Checkpoint after every run
+============================================================
+
+============================================================
+  DATASET: B3DB
+============================================================
+  Loading b3db_preprocessed.csv ...
+    Compounds: 7800 | Features: 1328
+    Class balance: [2847 4953] (pos=63.5%)
+
+  ── Baselines (B3DB) ─────────────────────────────
+    No Selection          : KNN=0.8555 | RF=0.9026 | AUC=0.9631 | feat=1328
+    MI Filter 20%         : KNN=0.8540 | RF=0.9064 | AUC=0.9632 | feat=265
+    Running Standalone GWO...
+    Standalone GWO        : KNN=0.8623 | RF=0.9026 | AUC=0.9636 | feat=342
+    Running Standalone PSO...
+    Standalone PSO        : KNN=0.8600 | RF=0.9071 | AUC=0.9639 | feat=315
+
+  ── Run 1/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1418 | feat=270
+    THDOA 20/30 | fit=0.1418 | feat=263
+    THDOA 30/30 | fit=0.1418 | feat=257
+  ✓ Stage 1: fit=0.1418 | feat=279 | time=392s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1414 | feat=173
+    CAMGWO 20/30 | fit=0.1386 | feat=147
+    CAMGWO 30/30 | fit=0.1324 | feat=82
+  ✓ Stage 2: fit=0.1324 | feat=81 | S1→S2=6.6% | time=407s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 68 features remaining
+    Pruning pass 2: 62 features remaining
+  ✓ Stage 3: 62 features | time=28s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 1 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :   62 / 1328 (  4.7% of total)  │
+  │  KNN Acc  : 0.8599                      │
+  │  SVM Acc  : 0.8340                      │
+  │  RF  Acc  : 0.8891                      │
+  │  RF  AUC  : 0.9577                      │
+  │  SVM AUC  : 0.8818                      │
+  │  S1→S2    : 6.6%                        │
+  │  Time     :    880s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 1/10]
+
+  ── Run 2/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1458 | feat=315
+    THDOA 20/30 | fit=0.1436 | feat=311
+    THDOA 30/30 | fit=0.1436 | feat=328
+  ✓ Stage 1: fit=0.1436 | feat=308 | time=391s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1385 | feat=186
+    CAMGWO 20/30 | fit=0.1365 | feat=189
+    CAMGWO 30/30 | fit=0.1313 | feat=133
+  ✓ Stage 2: fit=0.1313 | feat=133 | S1→S2=8.5% | time=427s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 125 features remaining
+    Pruning pass 2: 125 features remaining
+  ✓ Stage 3: 125 features | time=86s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 2 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  125 / 1328 (  9.4% of total)  │
+  │  KNN Acc  : 0.8595                      │
+  │  SVM Acc  : 0.8192                      │
+  │  RF  Acc  : 0.8897                      │
+  │  RF  AUC  : 0.9617                      │
+  │  SVM AUC  : 0.8898                      │
+  │  S1→S2    : 8.5%                        │
+  │  Time     :    964s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 2/10]
+
+  ── Run 3/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1464 | feat=310
+    THDOA 20/30 | fit=0.1442 | feat=290
+    THDOA 30/30 | fit=0.1442 | feat=281
+  ✓ Stage 1: fit=0.1442 | feat=262 | time=405s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1449 | feat=198
+    CAMGWO 20/30 | fit=0.1367 | feat=180
+    CAMGWO 30/30 | fit=0.1306 | feat=130
+  ✓ Stage 2: fit=0.1306 | feat=116 | S1→S2=9.4% | time=457s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 107 features remaining
+    Pruning pass 2: 104 features remaining
+  ✓ Stage 3: 104 features | time=73s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 3 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  104 / 1328 (  7.8% of total)  │
+  │  KNN Acc  : 0.8521                      │
+  │  SVM Acc  : 0.8083                      │
+  │  RF  Acc  : 0.8885                      │
+  │  RF  AUC  : 0.9589                      │
+  │  SVM AUC  : 0.8788                      │
+  │  S1→S2    : 9.4%                        │
+  │  Time     :    988s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 3/10]
+
+  ── Run 4/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1433 | feat=259
+    THDOA 20/30 | fit=0.1433 | feat=251
+    THDOA 30/30 | fit=0.1433 | feat=263
+  ✓ Stage 1: fit=0.1433 | feat=238 | time=557s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1434 | feat=184
+    CAMGWO 20/30 | fit=0.1378 | feat=161
+    CAMGWO 30/30 | fit=0.1295 | feat=125
+  ✓ Stage 2: fit=0.1295 | feat=112 | S1→S2=9.7% | time=548s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 84 features remaining
+    Pruning pass 2: 76 features remaining
+  ✓ Stage 3: 76 features | time=51s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 4 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :   76 / 1328 (  5.7% of total)  │
+  │  KNN Acc  : 0.8572                      │
+  │  SVM Acc  : 0.8288                      │
+  │  RF  Acc  : 0.8833                      │
+  │  RF  AUC  : 0.9566                      │
+  │  SVM AUC  : 0.8877                      │
+  │  S1→S2    : 9.7%                        │
+  │  Time     :   1208s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 4/10]
+
+  ── Run 5/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1443 | feat=270
+    THDOA 20/30 | fit=0.1443 | feat=262
+    THDOA 30/30 | fit=0.1442 | feat=291
+  ✓ Stage 1: fit=0.1442 | feat=294 | time=456s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1424 | feat=197
+    CAMGWO 20/30 | fit=0.1335 | feat=148
+    CAMGWO 30/30 | fit=0.1281 | feat=85
+  ✓ Stage 2: fit=0.1281 | feat=98 | S1→S2=11.2% | time=509s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 83 features remaining
+    Pruning pass 2: 83 features remaining
+  ✓ Stage 3: 83 features | time=48s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 5 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :   83 / 1328 (  6.2% of total)  │
+  │  KNN Acc  : 0.8513                      │
+  │  SVM Acc  : 0.8269                      │
+  │  RF  Acc  : 0.9000                      │
+  │  RF  AUC  : 0.9659                      │
+  │  SVM AUC  : 0.8879                      │
+  │  S1→S2    : 11.2%                        │
+  │  Time     :   1067s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 5/10]
+
+  ── Run 6/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1465 | feat=301
+    THDOA 20/30 | fit=0.1447 | feat=245
+    THDOA 30/30 | fit=0.1432 | feat=270
+  ✓ Stage 1: fit=0.1432 | feat=285 | time=454s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1415 | feat=203
+    CAMGWO 20/30 | fit=0.1392 | feat=219
+    CAMGWO 30/30 | fit=0.1327 | feat=85
+  ✓ Stage 2: fit=0.1327 | feat=100 | S1→S2=7.3% | time=485s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 82 features remaining
+    Pruning pass 2: 65 features remaining
+  ✓ Stage 3: 65 features | time=48s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 6 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :   65 / 1328 (  4.9% of total)  │
+  │  KNN Acc  : 0.8546                      │
+  │  SVM Acc  : 0.8077                      │
+  │  RF  Acc  : 0.8801                      │
+  │  RF  AUC  : 0.9508                      │
+  │  SVM AUC  : 0.8735                      │
+  │  S1→S2    : 7.3%                        │
+  │  Time     :   1036s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 6/10]
+
+  ── Run 7/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1460 | feat=256
+    THDOA 20/30 | fit=0.1446 | feat=267
+    THDOA 30/30 | fit=0.1446 | feat=288
+  ✓ Stage 1: fit=0.1446 | feat=250 | time=466s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1428 | feat=193
+    CAMGWO 20/30 | fit=0.1391 | feat=176
+    CAMGWO 30/30 | fit=0.1310 | feat=110
+  ✓ Stage 2: fit=0.1310 | feat=96 | S1→S2=9.4% | time=479s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 77 features remaining
+    Pruning pass 2: 74 features remaining
+  ✓ Stage 3: 74 features | time=44s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 7 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :   74 / 1328 (  5.6% of total)  │
+  │  KNN Acc  : 0.8577                      │
+  │  SVM Acc  : 0.8115                      │
+  │  RF  Acc  : 0.8833                      │
+  │  RF  AUC  : 0.9547                      │
+  │  SVM AUC  : 0.8638                      │
+  │  S1→S2    : 9.4%                        │
+  │  Time     :   1040s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 7/10]
+
+  ── Run 8/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1451 | feat=290
+    THDOA 20/30 | fit=0.1451 | feat=320
+    THDOA 30/30 | fit=0.1446 | feat=278
+  ✓ Stage 1: fit=0.1446 | feat=301 | time=458s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1378 | feat=201
+    CAMGWO 20/30 | fit=0.1355 | feat=159
+    CAMGWO 30/30 | fit=0.1325 | feat=129
+  ✓ Stage 2: fit=0.1325 | feat=129 | S1→S2=8.4% | time=506s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 124 features remaining
+    Pruning pass 2: 114 features remaining
+  ✓ Stage 3: 114 features | time=84s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 8 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  114 / 1328 (  8.6% of total)  │
+  │  KNN Acc  : 0.8572                      │
+  │  SVM Acc  : 0.8359                      │
+  │  RF  Acc  : 0.8987                      │
+  │  RF  AUC  : 0.9642                      │
+  │  SVM AUC  : 0.9038                      │
+  │  S1→S2    : 8.4%                        │
+  │  Time     :   1103s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 8/10]
+
+  ── Run 9/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1438 | feat=256
+    THDOA 20/30 | fit=0.1438 | feat=279
+    THDOA 30/30 | fit=0.1438 | feat=279
+  ✓ Stage 1: fit=0.1438 | feat=253 | time=441s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1416 | feat=179
+    CAMGWO 20/30 | fit=0.1384 | feat=165
+    CAMGWO 30/30 | fit=0.1300 | feat=87
+  ✓ Stage 2: fit=0.1300 | feat=65 | S1→S2=9.6% | time=474s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 51 features remaining
+    Pruning pass 2: 50 features remaining
+  ✓ Stage 3: 50 features | time=22s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 9 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :   50 / 1328 (  3.8% of total)  │
+  │  KNN Acc  : 0.8454                      │
+  │  SVM Acc  : 0.7936                      │
+  │  RF  Acc  : 0.8808                      │
+  │  RF  AUC  : 0.9526                      │
+  │  SVM AUC  : 0.8543                      │
+  │  S1→S2    : 9.6%                        │
+  │  Time     :    987s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 9/10]
+
+  ── Run 10/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.1447 | feat=325
+    THDOA 20/30 | fit=0.1447 | feat=281
+    THDOA 30/30 | fit=0.1447 | feat=351
+  ✓ Stage 1: fit=0.1447 | feat=324 | time=436s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.1377 | feat=176
+    CAMGWO 20/30 | fit=0.1377 | feat=172
+    CAMGWO 30/30 | fit=0.1306 | feat=85
+  ✓ Stage 2: fit=0.1306 | feat=86 | S1→S2=9.7% | time=481s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 53 features remaining
+    Pruning pass 2: 44 features remaining
+  ✓ Stage 3: 44 features | time=29s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 10 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :   44 / 1328 (  3.3% of total)  │
+  │  KNN Acc  : 0.8456                      │
+  │  SVM Acc  : 0.8218                      │
+  │  RF  Acc  : 0.8756                      │
+  │  RF  AUC  : 0.9483                      │
+  │  SVM AUC  : 0.8836                      │
+  │  S1→S2    : 9.7%                        │
+  │  Time     :    992s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 10/10]
+
+============================================================
+  SUMMARY — B3DB (10 runs, SMOTE=ON)
+============================================================
+  KNN Acc  : 0.8540 ± 0.0050 (best=0.8599)
+  SVM Acc  : 0.8188 ± 0.0127 (best=0.8359)
+  RF  Acc  : 0.8869 ± 0.0075 (best=0.9000)
+  RF  AUC  : 0.9571 ± 0.0054 (best=0.9659)
+  Features : 79.7 ± 25.6 / 1328 (94.0% reduction)
+  S2 Impr  : 9.0%
+
+  Baselines (with SMOTE):
+    no_selection          : KNN=0.8555 | RF=0.9026 | AUC=0.9631 | feat=1328
+    mi_filter_20pct       : KNN=0.8540 | RF=0.9064 | AUC=0.9632 | feat=265
+    standalone_gwo        : KNN=0.8623 | RF=0.9026 | AUC=0.9636 | feat=342
+    standalone_pso        : KNN=0.8600 | RF=0.9071 | AUC=0.9639 | feat=315
+
+  Top features:
+    █████░░░░░  JGI4 (5/10 runs)
+    █████░░░░░  BCUTZ-1h (5/10 runs)
+    ████░░░░░░  SpAbs_A (4/10 runs)
+    ████░░░░░░  VR1_Dt (4/10 runs)
+    ████░░░░░░  AETA_beta_s (4/10 runs)
+    ████░░░░░░  Kier2 (4/10 runs)
+    ███░░░░░░░  VR1_A (3/10 runs)
+    ███░░░░░░░  ATS3Z (3/10 runs)
+    ███░░░░░░░  GATS8d (3/10 runs)
+    ███░░░░░░░  LogEE_Dzpe (3/10 runs)
+
+  Saved: results_smote/b3db_results.json
+
+============================================================
+  DATASET: Ames
+============================================================
+  Loading ames_preprocessed.csv ...
+    Compounds: 7255 | Features: 1280
+    Class balance: [3304 3951] (pos=54.5%)
+
+  ── Baselines (Ames) ─────────────────────────────
+    No Selection          : KNN=0.7802 | RF=0.8436 | AUC=0.9052 | feat=1280
+    MI Filter 20%         : KNN=0.7749 | RF=0.8243 | AUC=0.8907 | feat=256
+    Running Standalone GWO...
+    Standalone GWO        : KNN=0.7770 | RF=0.8360 | AUC=0.8970 | feat=372
+    Running Standalone PSO...
+    Standalone PSO        : KNN=0.7790 | RF=0.8367 | AUC=0.8973 | feat=305
+
+  ── Run 1/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2178 | feat=346
+    THDOA 20/30 | fit=0.2178 | feat=322
+    THDOA 30/30 | fit=0.2178 | feat=348
+  ✓ Stage 1: fit=0.2178 | feat=352 | time=444s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2099 | feat=184
+    CAMGWO 20/30 | fit=0.2070 | feat=145
+    CAMGWO 30/30 | fit=0.1976 | feat=177
+  ✓ Stage 2: fit=0.1976 | feat=170 | S1→S2=9.3% | time=448s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 163 features remaining
+    Pruning pass 2: 163 features remaining
+  ✓ Stage 3: 163 features | time=120s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 1 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  163 / 1280 ( 12.7% of total)  │
+  │  KNN Acc  : 0.7677                      │
+  │  SVM Acc  : 0.7243                      │
+  │  RF  Acc  : 0.8215                      │
+  │  RF  AUC  : 0.8877                      │
+  │  SVM AUC  : 0.8128                      │
+  │  S1→S2    : 9.3%                        │
+  │  Time     :   1061s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 1/10]
+
+  ── Run 2/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2159 | feat=352
+    THDOA 20/30 | fit=0.2159 | feat=352
+    THDOA 30/30 | fit=0.2157 | feat=375
+  ✓ Stage 1: fit=0.2157 | feat=399 | time=463s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2128 | feat=307
+    CAMGWO 20/30 | fit=0.2056 | feat=150
+    CAMGWO 30/30 | fit=0.2038 | feat=211
+  ✓ Stage 2: fit=0.2038 | feat=187 | S1→S2=5.5% | time=457s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 182 features remaining
+    Pruning pass 2: 182 features remaining
+  ✓ Stage 3: 182 features | time=144s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 2 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  182 / 1280 ( 14.2% of total)  │
+  │  KNN Acc  : 0.7741                      │
+  │  SVM Acc  : 0.7409                      │
+  │  RF  Acc  : 0.8284                      │
+  │  RF  AUC  : 0.9078                      │
+  │  SVM AUC  : 0.8213                      │
+  │  S1→S2    : 5.5%                        │
+  │  Time     :   1118s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 2/10]
+
+  ── Run 3/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2152 | feat=354
+    THDOA 20/30 | fit=0.2152 | feat=354
+    THDOA 30/30 | fit=0.2152 | feat=354
+  ✓ Stage 1: fit=0.2152 | feat=364 | time=449s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2079 | feat=194
+    CAMGWO 20/30 | fit=0.2060 | feat=135
+    CAMGWO 30/30 | fit=0.2025 | feat=186
+  ✓ Stage 2: fit=0.2025 | feat=175 | S1→S2=5.9% | time=480s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 154 features remaining
+    Pruning pass 2: 142 features remaining
+  ✓ Stage 3: 142 features | time=139s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 3 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  142 / 1280 ( 11.1% of total)  │
+  │  KNN Acc  : 0.7728                      │
+  │  SVM Acc  : 0.7553                      │
+  │  RF  Acc  : 0.8374                      │
+  │  RF  AUC  : 0.9177                      │
+  │  SVM AUC  : 0.8270                      │
+  │  S1→S2    : 5.9%                        │
+  │  Time     :   1121s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 3/10]
+
+  ── Run 4/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2176 | feat=360
+    THDOA 20/30 | fit=0.2176 | feat=361
+    THDOA 30/30 | fit=0.2176 | feat=362
+  ✓ Stage 1: fit=0.2176 | feat=350 | time=452s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2133 | feat=188
+    CAMGWO 20/30 | fit=0.2044 | feat=167
+    CAMGWO 30/30 | fit=0.1996 | feat=119
+  ✓ Stage 2: fit=0.1996 | feat=119 | S1→S2=8.3% | time=442s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 107 features remaining
+    Pruning pass 2: 103 features remaining
+  ✓ Stage 3: 103 features | time=61s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 4 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  103 / 1280 (  8.0% of total)  │
+  │  KNN Acc  : 0.7661                      │
+  │  SVM Acc  : 0.7333                      │
+  │  RF  Acc  : 0.8139                      │
+  │  RF  AUC  : 0.8978                      │
+  │  SVM AUC  : 0.7998                      │
+  │  S1→S2    : 8.3%                        │
+  │  Time     :   1003s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 4/10]
+
+  ── Run 5/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2152 | feat=329
+    THDOA 20/30 | fit=0.2152 | feat=335
+    THDOA 30/30 | fit=0.2152 | feat=354
+  ✓ Stage 1: fit=0.2152 | feat=331 | time=458s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2122 | feat=280
+    CAMGWO 20/30 | fit=0.2069 | feat=194
+    CAMGWO 30/30 | fit=0.2021 | feat=177
+  ✓ Stage 2: fit=0.2021 | feat=173 | S1→S2=6.1% | time=456s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 153 features remaining
+    Pruning pass 2: 147 features remaining
+  ✓ Stage 3: 147 features | time=114s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 5 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  147 / 1280 ( 11.5% of total)  │
+  │  KNN Acc  : 0.7825                      │
+  │  SVM Acc  : 0.7312                      │
+  │  RF  Acc  : 0.8215                      │
+  │  RF  AUC  : 0.9010                      │
+  │  SVM AUC  : 0.8195                      │
+  │  S1→S2    : 6.1%                        │
+  │  Time     :   1082s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 5/10]
+
+  ── Run 6/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2179 | feat=324
+    THDOA 20/30 | fit=0.2179 | feat=371
+    THDOA 30/30 | fit=0.2179 | feat=322
+  ✓ Stage 1: fit=0.2179 | feat=356 | time=457s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2091 | feat=185
+    CAMGWO 20/30 | fit=0.2056 | feat=174
+    CAMGWO 30/30 | fit=0.1986 | feat=102
+  ✓ Stage 2: fit=0.1986 | feat=89 | S1→S2=8.8% | time=448s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 82 features remaining
+    Pruning pass 2: 68 features remaining
+  ✓ Stage 3: 68 features | time=37s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 6 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :   68 / 1280 (  5.3% of total)  │
+  │  KNN Acc  : 0.7715                      │
+  │  SVM Acc  : 0.7195                      │
+  │  RF  Acc  : 0.8112                      │
+  │  RF  AUC  : 0.8925                      │
+  │  SVM AUC  : 0.7934                      │
+  │  S1→S2    : 8.8%                        │
+  │  Time     :    985s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 6/10]
+
+  ── Run 7/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2161 | feat=372
+    THDOA 20/30 | fit=0.2161 | feat=355
+    THDOA 30/30 | fit=0.2161 | feat=342
+  ✓ Stage 1: fit=0.2161 | feat=383 | time=487s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2123 | feat=213
+    CAMGWO 20/30 | fit=0.2040 | feat=140
+    CAMGWO 30/30 | fit=0.2040 | feat=158
+  ✓ Stage 2: fit=0.2040 | feat=136 | S1→S2=5.6% | time=445s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 125 features remaining
+    Pruning pass 2: 124 features remaining
+  ✓ Stage 3: 124 features | time=77s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 7 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  124 / 1280 (  9.7% of total)  │
+  │  KNN Acc  : 0.7618                      │
+  │  SVM Acc  : 0.7298                      │
+  │  RF  Acc  : 0.8236                      │
+  │  RF  AUC  : 0.8998                      │
+  │  SVM AUC  : 0.8093                      │
+  │  S1→S2    : 5.6%                        │
+  │  Time     :   1066s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 7/10]
+
+  ── Run 8/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2160 | feat=319
+    THDOA 20/30 | fit=0.2160 | feat=346
+    THDOA 30/30 | fit=0.2160 | feat=352
+  ✓ Stage 1: fit=0.2160 | feat=350 | time=474s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2110 | feat=309
+    CAMGWO 20/30 | fit=0.2034 | feat=265
+    CAMGWO 30/30 | fit=0.1966 | feat=148
+  ✓ Stage 2: fit=0.1966 | feat=141 | S1→S2=9.0% | time=476s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 116 features remaining
+    Pruning pass 2: 116 features remaining
+  ✓ Stage 3: 116 features | time=74s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 8 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  116 / 1280 (  9.1% of total)  │
+  │  KNN Acc  : 0.7803                      │
+  │  SVM Acc  : 0.7126                      │
+  │  RF  Acc  : 0.8015                      │
+  │  RF  AUC  : 0.8874                      │
+  │  SVM AUC  : 0.7890                      │
+  │  S1→S2    : 9.0%                        │
+  │  Time     :   1076s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 8/10]
+
+  ── Run 9/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2135 | feat=354
+    THDOA 20/30 | fit=0.2116 | feat=351
+    THDOA 30/30 | fit=0.2116 | feat=357
+  ✓ Stage 1: fit=0.2116 | feat=372 | time=454s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2159 | feat=191
+    CAMGWO 20/30 | fit=0.2069 | feat=151
+    CAMGWO 30/30 | fit=0.2000 | feat=189
+  ✓ Stage 2: fit=0.2000 | feat=190 | S1→S2=5.5% | time=443s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 165 features remaining
+    Pruning pass 2: 165 features remaining
+  ✓ Stage 3: 165 features | time=138s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 9 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  165 / 1280 ( 12.9% of total)  │
+  │  KNN Acc  : 0.7665                      │
+  │  SVM Acc  : 0.7402                      │
+  │  RF  Acc  : 0.8222                      │
+  │  RF  AUC  : 0.9011                      │
+  │  SVM AUC  : 0.8095                      │
+  │  S1→S2    : 5.5%                        │
+  │  Time     :   1086s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 9/10]
+
+  ── Run 10/10 ──────────────────────────
+  [Stage 1] THDOA (20 agents, 30 iters)...
+    THDOA 10/30 | fit=0.2123 | feat=326
+    THDOA 20/30 | fit=0.2123 | feat=312
+    THDOA 30/30 | fit=0.2123 | feat=350
+  ✓ Stage 1: fit=0.2123 | feat=342 | time=455s
+  [Stage 2] CAMGWO (3×7 wolves, 30 iters)...
+    CAMGWO 10/30 | fit=0.2141 | feat=273
+    CAMGWO 20/30 | fit=0.2035 | feat=165
+    CAMGWO 30/30 | fit=0.2035 | feat=141
+  ✓ Stage 2: fit=0.2035 | feat=161 | S1→S2=4.1% | time=469s
+  [Stage 3] Greedy pruning...
+    Pruning pass 1: 155 features remaining
+    Pruning pass 2: 135 features remaining
+  ✓ Stage 3: 135 features | time=107s
+
+  ┌─────────────────────────────────────────┐
+  │  RUN 10 RESULTS (SMOTE=ON )             │
+  ├─────────────────────────────────────────┤
+  │  Features :  135 / 1280 ( 10.5% of total)  │
+  │  KNN Acc  : 0.7669                      │
+  │  SVM Acc  : 0.7429                      │
+  │  RF  Acc  : 0.8277                      │
+  │  RF  AUC  : 0.9050                      │
+  │  SVM AUC  : 0.8184                      │
+  │  S1→S2    : 4.1%                        │
+  │  Time     :   1079s                      │
+  └─────────────────────────────────────────┘
+  [Checkpoint saved — run 10/10]
+
+============================================================
+  SUMMARY — Ames (10 runs, SMOTE=ON)
+============================================================
+  KNN Acc  : 0.7710 ± 0.0062 (best=0.7825)
+  SVM Acc  : 0.7330 ± 0.0118 (best=0.7553)
+  RF  Acc  : 0.8209 ± 0.0095 (best=0.8374)
+  RF  AUC  : 0.8998 ± 0.0088 (best=0.9177)
+  Features : 134.5 ± 31.8 / 1280 (89.5% reduction)
+  S2 Impr  : 6.8%
+
+  Baselines (with SMOTE):
+    no_selection          : KNN=0.7802 | RF=0.8436 | AUC=0.9052 | feat=1280
+    mi_filter_20pct       : KNN=0.7749 | RF=0.8243 | AUC=0.8907 | feat=256
+    standalone_gwo        : KNN=0.7770 | RF=0.8360 | AUC=0.8970 | feat=372
+    standalone_pso        : KNN=0.7790 | RF=0.8367 | AUC=0.8973 | feat=305
+
+  Top features:
+    ██████░░░░  AATSC7m (6/10 runs)
+    █████░░░░░  AETA_beta (5/10 runs)
+    █████░░░░░  AETA_eta_R (5/10 runs)
+    ████░░░░░░  AATS2i (4/10 runs)
+    ████░░░░░░  MATS3d (4/10 runs)
+    ████░░░░░░  VE2_Dzse (4/10 runs)
+    ████░░░░░░  Xc-5d (4/10 runs)
+    ████░░░░░░  Xp-7d (4/10 runs)
+    ████░░░░░░  VR1_Dt (4/10 runs)
+    ████░░░░░░  SdssC (4/10 runs)
+
+  Saved: results_smote/ames_results.json
+
+
+============================================================
+  FINAL RESULTS TABLE (SMOTE=ON)
+============================================================
+  Dataset    KNN Acc   SVM Acc   RF Acc    RF AUC   Feats   Reduc%
+  --------------------------------------------------------------
+  B3DB        0.8540    0.8188   0.8869    0.9571    79.7    94.0%
+  Ames        0.7710    0.7330   0.8209    0.8998   134.5    89.5%
+
+  B3DB published best: LDA-RASAR Acc=0.781, MegaMolBART AUC=0.88
+  Ames published best: TDC baseline AUC=0.84
+
+  Total runtime : 6.9 hours
+  Results saved : results_smote/

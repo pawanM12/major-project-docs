@@ -1,0 +1,64 @@
+
+========== B3DB ==========
+Mordred X_full: (7800, 1328)
+Mordred consensus k>=2: (7800, 191)
+Morgan fp: (7800, 1024)
+X_ours: (7800, 1215)  X_baseline: (7800, 2352)  y: (7800,)
+positives: 4953/7800  (63.50%)
+
+[B3DB] Tuning OURS (consensus + Morgan), 40 trials ...
+  best CV AUC during tuning: 0.9581  (1749s)
+  best params: {'n_estimators': 653, 'learning_rate': 0.04313119489546335, 'num_leaves': 63, 'max_depth': 10, 'min_child_samples': 52, 'reg_alpha': 6.351670798764647e-08, 'reg_lambda': 0.002074590655868874, 'feature_fraction': 0.5143686093013832, 'bagging_fraction': 0.9447782097330527, 'bagging_freq': 9}
+[B3DB] Evaluating OURS with tuned params ...
+  OURS  AUC=0.9581 ± 0.0071  Acc=0.8855  F1=0.9119  MCC=0.7505  (53s)
+
+[B3DB] Tuning BASELINE (full Mordred + Morgan), 40 trials ...
+  best CV AUC during tuning: 0.9598  (8415s)
+  best params: {'n_estimators': 579, 'learning_rate': 0.02205579419591087, 'num_leaves': 74, 'max_depth': 8, 'min_child_samples': 40, 'reg_alpha': 3.1040193919734974e-08, 'reg_lambda': 0.8668182054685962, 'feature_fraction': 0.9846349260243588, 'bagging_fraction': 0.9036911147636469, 'bagging_freq': 12}
+[B3DB] Evaluating BASELINE with tuned params ...
+  BASE  AUC=0.9598 ± 0.0074  Acc=0.8896  F1=0.9150  MCC=0.7596  (226s)
+
+[B3DB] Δ AUC (ours - baseline) = -0.0017
+[B3DB] Saved fp_results_b3db.json   total 10451s
+
+========== Ames ==========
+Mordred X_full: (7255, 1280)
+Mordred consensus k>=2: (7255, 254)
+Morgan fp: (7255, 1024)
+X_ours: (7255, 1278)  X_baseline: (7255, 2304)  y: (7255,)
+positives: 3951/7255  (54.46%)
+
+[Ames] Tuning OURS (consensus + Morgan), 40 trials ...
+  best CV AUC during tuning: 0.9188  (1640s)
+  best params: {'n_estimators': 734, 'learning_rate': 0.09006936971042595, 'num_leaves': 99, 'max_depth': 9, 'min_child_samples': 9, 'reg_alpha': 1.986848196901569e-06, 'reg_lambda': 0.2836752631917932, 'feature_fraction': 0.9262870175969847, 'bagging_fraction': 0.9986824335359543, 'bagging_freq': 8}
+[Ames] Evaluating OURS with tuned params ...
+  OURS  AUC=0.9188 ± 0.0041  Acc=0.8430  F1=0.8570  MCC=0.6832  (86s)
+
+[Ames] Tuning BASELINE (full Mordred + Morgan), 40 trials ...
+  best CV AUC during tuning: 0.9188  (7484s)
+  best params: {'n_estimators': 565, 'learning_rate': 0.07191945686151135, 'num_leaves': 104, 'max_depth': 11, 'min_child_samples': 11, 'reg_alpha': 3.561989827636212e-08, 'reg_lambda': 0.09181701971714967, 'feature_fraction': 0.8642759038850337, 'bagging_fraction': 0.9044335532316262, 'bagging_freq': 11}
+[Ames] Evaluating BASELINE with tuned params ...
+  BASE  AUC=0.9188 ± 0.0051  Acc=0.8407  F1=0.8550  MCC=0.6785  (322s)
+
+[Ames] Δ AUC (ours - baseline) = -0.0000
+[Ames] Saved fp_results_ames.json   total 9534s
+
+========================================================================
+FINAL SUMMARY
+========================================================================
+
+B3DB:
+  OURS     AUC=0.9581±0.0071  Acc=0.8855  F1=0.9119  MCC=0.7505
+  BASELINE AUC=0.9598±0.0074  Acc=0.8896  F1=0.9150  MCC=0.7596
+  Δ vs published baseline (0.9558):  +0.0023
+  Δ vs this-script tuned baseline:        -0.0017
+  Δ vs prior final_blast hybrid (no FP) (0.9595): -0.0014
+  Winner: BASELINE  (|Δ|>0.005 meaningful? NO)
+
+Ames:
+  OURS     AUC=0.9188±0.0041  Acc=0.8430  F1=0.8570  MCC=0.6832
+  BASELINE AUC=0.9188±0.0051  Acc=0.8407  F1=0.8550  MCC=0.6785
+  Δ vs published baseline (0.9071):  +0.0117
+  Δ vs this-script tuned baseline:        -0.0000
+  Δ vs prior consensus k>=2 (no FP) (0.9147): +0.0041
+  Winner: BASELINE  (|Δ|>0.005 meaningful? NO)

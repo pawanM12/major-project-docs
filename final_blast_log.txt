@@ -1,0 +1,54 @@
+
+============================================================
+  B3DB
+============================================================
+  Consensus k>=2: 191 of 1328 features
+  Tuning LGB on FULL features (60 trials)...
+  Tuning LGB on consensus (60 trials)...
+  Tuning XGB on consensus (40 trials)...
+  Hierarchical hybrid ensemble evaluation...
+    Fold 1/5
+      LGB-full: 0.9640 | Hybrid ensemble: 0.9663 | Δ=+0.0023
+    Fold 2/5
+      LGB-full: 0.9606 | Hybrid ensemble: 0.9580 | Δ=-0.0026
+    Fold 3/5
+      LGB-full: 0.9520 | Hybrid ensemble: 0.9542 | Δ=+0.0022
+    Fold 4/5
+      LGB-full: 0.9509 | Hybrid ensemble: 0.9484 | Δ=-0.0024
+    Fold 5/5
+      LGB-full: 0.9704 | Hybrid ensemble: 0.9708 | Δ=+0.0004
+
+  --- B3DB FINAL_BLAST RESULTS ---
+  HYBRID ENSEMBLE     : AUC=0.9595±0.0081  Acc=0.8859  F1=0.9125  MCC=0.7515
+  LGB-on-FULL anchor  : AUC=0.9596±0.0074
+  Δ vs anchor         : -0.0000
+  Δ vs published base : +0.0037
+  Per-fold ensemble AUCs: [0.9663, 0.958, 0.9542, 0.9484, 0.9708]
+  ✅ BEATS PUBLISHED BASELINE (0.9558)
+
+============================================================
+  Ames
+============================================================
+  Consensus k>=2: 254 of 1280 features
+  Tuning LGB on FULL features (60 trials)...
+  Tuning LGB on consensus (60 trials)...
+  Tuning XGB on consensus (40 trials)...
+  Hierarchical hybrid ensemble evaluation...
+    Fold 1/5
+      LGB-full: 0.9181 | Hybrid ensemble: 0.9151 | Δ=-0.0031
+    Fold 2/5
+      LGB-full: 0.9184 | Hybrid ensemble: 0.9151 | Δ=-0.0033
+    Fold 3/5
+      LGB-full: 0.9158 | Hybrid ensemble: 0.9129 | Δ=-0.0029
+    Fold 4/5
+      LGB-full: 0.9101 | Hybrid ensemble: 0.9105 | Δ=+0.0004
+    Fold 5/5
+      LGB-full: 0.9240 | Hybrid ensemble: 0.9214 | Δ=-0.0027
+
+  --- Ames FINAL_BLAST RESULTS ---
+  HYBRID ENSEMBLE     : AUC=0.9150±0.0036  Acc=0.8346  F1=0.8559  MCC=0.6682
+  LGB-on-FULL anchor  : AUC=0.9173±0.0045
+  Δ vs anchor         : -0.0023
+  Δ vs published base : +0.0079
+  Per-fold ensemble AUCs: [0.9151, 0.9151, 0.9129, 0.9105, 0.9214]
+  ✅ BEATS PUBLISHED BASELINE (0.9071)

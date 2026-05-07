@@ -1,0 +1,172 @@
+
+============================================================
+  FAIR FEATURE SELECTION COMPARISON — RFE REMOVED
+  Methods: No Selection, MI Filter, Chi2,
+           GWO, PSO, WOA, HHO
+  Metaheuristics: 5 runs × 20 agents × 30 iters
+  Estimated time: 3-4 hours
+============================================================
+
+============================================================
+  FEATURE SELECTION COMPARISON — B3DB
+  Metaheuristics: 5 independent runs each
+============================================================
+  Loaded: 7800 compounds, 1328 features
+  Class balance: [2847 4953] (pos=63.5%)
+
+  No Selection — fixed mask, 5 RF evaluations...
+  → Acc=0.8960 AUC=0.9631 F1=0.9189 MCC=0.7744 feat=1328.0
+  [Checkpoint saved]
+
+  MI Filter 10% — fixed mask, 5 RF evaluations...
+  → Acc=0.8945 AUC=0.9618 F1=0.9178 MCC=0.7710 feat=132.0
+  [Checkpoint saved]
+
+  Chi2 Filter 10% — fixed mask, 5 RF evaluations...
+  → Acc=0.8922 AUC=0.9625 F1=0.9157 MCC=0.7663 feat=132.0
+  [Checkpoint saved]
+
+  Standalone GWO — 5 independent runs (20 agents, 30 iters)...
+      GWO 10/30 fit=0.1454 feat=340
+      GWO 20/30 fit=0.1444 feat=316
+      GWO 30/30 fit=0.1444 feat=340
+    Run 1/5: Acc=0.8981 AUC=0.9616 feat=332 time=653s
+      GWO 10/30 fit=0.1450 feat=371
+      GWO 20/30 fit=0.1450 feat=330
+      GWO 30/30 fit=0.1450 feat=353
+    Run 2/5: Acc=0.8955 AUC=0.9635 feat=344 time=525s
+      GWO 10/30 fit=0.1480 feat=363
+      GWO 20/30 fit=0.1478 feat=346
+      GWO 30/30 fit=0.1456 feat=337
+    Run 3/5: Acc=0.8936 AUC=0.9608 feat=311 time=569s
+      GWO 10/30 fit=0.1476 feat=342
+      GWO 20/30 fit=0.1462 feat=340
+      GWO 30/30 fit=0.1435 feat=326
+    Run 4/5: Acc=0.8904 AUC=0.9592 feat=317 time=571s
+      GWO 10/30 fit=0.1443 feat=321
+      GWO 20/30 fit=0.1443 feat=336
+      GWO 30/30 fit=0.1443 feat=344
+    Run 5/5: Acc=0.8974 AUC=0.9637 feat=353 time=517s
+  → Mean: Acc=0.8950 AUC=0.9618 F1=0.9181 MCC=0.7722 feat=331.4
+  [Checkpoint saved]
+
+  Standalone PSO — 5 independent runs (20 agents, 30 iters)...
+      PSO 10/30 fit=0.1446 feat=306
+      PSO 20/30 fit=0.1446 feat=283
+      PSO 30/30 fit=0.1441 feat=295
+    Run 1/5: Acc=0.9051 AUC=0.9622 feat=306 time=587s
+      PSO 10/30 fit=0.1435 feat=270
+      PSO 20/30 fit=0.1435 feat=309
+      PSO 30/30 fit=0.1435 feat=274
+    Run 2/5: Acc=0.8949 AUC=0.9625 feat=281 time=619s
+      PSO 10/30 fit=0.1411 feat=251
+      PSO 20/30 fit=0.1411 feat=281
+      PSO 30/30 fit=0.1411 feat=279
+    Run 3/5: Acc=0.8821 AUC=0.9600 feat=281 time=552s
+      PSO 10/30 fit=0.1448 feat=297
+      PSO 20/30 fit=0.1448 feat=289
+      PSO 30/30 fit=0.1420 feat=333
+    Run 4/5: Acc=0.8821 AUC=0.9587 feat=316 time=582s
+      PSO 10/30 fit=0.1430 feat=290
+      PSO 20/30 fit=0.1430 feat=309
+      PSO 30/30 fit=0.1430 feat=322
+    Run 5/5: Acc=0.8917 AUC=0.9651 feat=312 time=478s
+  → Mean: Acc=0.8912 AUC=0.9617 F1=0.9153 MCC=0.7635 feat=299.2
+  [Checkpoint saved]
+
+  Standalone WOA — 5 independent runs (20 agents, 30 iters)...
+      WOA 10/30 fit=0.1479 feat=332
+      WOA 20/30 fit=0.1479 feat=357
+      WOA 30/30 fit=0.1475 feat=319
+    Run 1/5: Acc=0.9064 AUC=0.9634 feat=352 time=603s
+      WOA 10/30 fit=0.1475 feat=336
+      WOA 20/30 fit=0.1461 feat=312
+      WOA 30/30 fit=0.1461 feat=312
+    Run 2/5: Acc=0.8917 AUC=0.9611 feat=303 time=563s
+      WOA 10/30 fit=0.1488 feat=328
+      WOA 20/30 fit=0.1485 feat=391
+      WOA 30/30 fit=0.1485 feat=397
+    Run 3/5: Acc=0.8942 AUC=0.9622 feat=428 time=598s
+      WOA 10/30 fit=0.1453 feat=356
+      WOA 20/30 fit=0.1453 feat=376
+      WOA 30/30 fit=0.1453 feat=371
+    Run 4/5: Acc=0.8846 AUC=0.9573 feat=359 time=588s
+      WOA 10/30 fit=0.1465 feat=325
+      WOA 20/30 fit=0.1465 feat=342
+      WOA 30/30 fit=0.1438 feat=298
+    Run 5/5: Acc=0.8962 AUC=0.9669 feat=306 time=565s
+  → Mean: Acc=0.8946 AUC=0.9622 F1=0.9179 MCC=0.7712 feat=349.6
+  [Checkpoint saved]
+
+  Standalone HHO — 5 independent runs (20 agents, 30 iters)...
+      HHO 10/30 fit=0.1420 feat=237
+      HHO 20/30 fit=0.1420 feat=249
+      HHO 30/30 fit=0.1394 feat=230
+    Run 1/5: Acc=0.9032 AUC=0.9639 feat=258 time=479s
+      HHO 10/30 fit=0.1470 feat=348
+      HHO 20/30 fit=0.1461 feat=325
+      HHO 30/30 fit=0.1453 feat=331
+    Run 2/5: Acc=0.8955 AUC=0.9627 feat=325 time=551s
+      HHO 10/30 fit=0.1389 feat=241
+      HHO 20/30 fit=0.1377 feat=217
+      HHO 30/30 fit=0.1377 feat=238
+    Run 3/5: Acc=0.8885 AUC=0.9608 feat=247 time=478s
+      HHO 10/30 fit=0.1389 feat=234
+      HHO 20/30 fit=0.1389 feat=213
+      HHO 30/30 fit=0.1389 feat=214
+    Run 4/5: Acc=0.8878 AUC=0.9576 feat=204 time=316s
+      HHO 10/30 fit=0.1455 feat=295
+      HHO 20/30 fit=0.1449 feat=308
+      HHO 30/30 fit=0.1439 feat=285
+    Run 5/5: Acc=0.8994 AUC=0.9657 feat=328 time=185s
+  → Mean: Acc=0.8949 AUC=0.9621 F1=0.9181 MCC=0.7717 feat=272.4
+  [Checkpoint saved]
+
+============================================================
+  FINAL TABLE — B3DB
+============================================================
+  Method                      Acc      AUC       F1      MCC   Feats
+  ----------------------------------------------------------
+  No_Selection             0.8960   0.9631   0.9189   0.7744    1328
+  MI_Filter                0.8945   0.9618   0.9178   0.7710   132.0
+  Chi2_Filter              0.8922   0.9625   0.9157   0.7663   132.0
+  Standalone_GWO           0.8950   0.9618   0.9181   0.7722   331.4
+  Standalone_PSO           0.8912   0.9617   0.9153   0.7635   299.2
+  Standalone_WOA           0.8946   0.9622   0.9179   0.7712   349.6
+  Standalone_HHO           0.8949   0.9621   0.9181   0.7717   272.4
+  THDOA-CAMGWO(Ours)       0.8869   0.9571      ---      ---    79.7
+
+============================================================
+  FEATURE SELECTION COMPARISON — Ames
+  Metaheuristics: 5 independent runs each
+============================================================
+  Loaded: 7255 compounds, 1280 features
+  Class balance: [3304 3951] (pos=54.5%)
+
+  No Selection — fixed mask, 5 RF evaluations...
+  → Acc=0.8405 AUC=0.9114 F1=0.8522 MCC=0.6793 feat=1280.0
+  [Checkpoint saved]
+
+  MI Filter 10% — fixed mask, 5 RF evaluations...
+  → Acc=0.8226 AUC=0.8920 F1=0.8359 MCC=0.6430 feat=128.0
+  [Checkpoint saved]
+
+  Chi2 Filter 10% — fixed mask, 5 RF evaluations...
+  → Acc=0.8338 AUC=0.9052 F1=0.8466 MCC=0.6653 feat=128.0
+  [Checkpoint saved]
+
+  Standalone GWO — 5 independent runs (20 agents, 30 iters)...
+      GWO 10/30 fit=0.2128 feat=342
+      GWO 20/30 fit=0.2128 feat=329
+      GWO 30/30 fit=0.2128 feat=353
+    Run 1/5: Acc=0.8318 AUC=0.8947 feat=326 time=165s
+      GWO 10/30 fit=0.2142 feat=312
+      GWO 20/30 fit=0.2142 feat=340
+      GWO 30/30 fit=0.2121 feat=309
+    Run 2/5: Acc=0.8380 AUC=0.9111 feat=328 time=158s
+      GWO 10/30 fit=0.2143 feat=317
+      GWO 20/30 fit=0.2143 feat=316
+      GWO 30/30 fit=0.2143 feat=313
+    Run 3/5: Acc=0.8456 AUC=0.9187 feat=341 time=147s
+      GWO 10/30 fit=0.2142 feat=347
+      GWO 20/30 fit=0.2137 feat=340

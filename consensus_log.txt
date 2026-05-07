@@ -1,0 +1,54 @@
+
+============================================================
+  B3DB
+============================================================
+
+  STABILITY (pairwise Jaccard, 10 runs):
+    Mean: 0.0517  Std: 0.0185  Min: 0.0159  Max: 0.0963
+    Random expected (k=68, n=1328): 0.0265
+    Stability ratio vs random: 2.0x
+
+  FREQUENCY DISTRIBUTION (total unique: 437):
+    Features in >=5/10 runs: 1
+    Features in >=4/10 runs: 4
+    Features in >=3/10 runs: 52
+    Features in >=2/10 runs: 191
+    Features in >=1/10 runs: 437
+
+  CONSENSUS SUBSET EVALUATION:
+    k>=5: only 1 features - skipping
+    k>=4: only 4 features - skipping
+    k>=3:  52 features  | AUC=0.9550+/-0.0086  Acc=0.8817  F1=0.9097  MCC=0.7419
+    k>=2: 191 features  | AUC=0.9569+/-0.0084  Acc=0.8847  F1=0.9118  MCC=0.7487
+
+  BEST: k>=2, 191 features, AUC=0.9569
+    Acc=0.8847  F1=0.9118  MCC=0.7487
+
+============================================================
+  Ames
+============================================================
+
+  STABILITY (pairwise Jaccard, 10 runs):
+    Mean: 0.0783  Std: 0.0206  Min: 0.0360  Max: 0.1377
+    Random expected (k=86, n=1280): 0.0348
+    Stability ratio vs random: 2.3x
+
+  FREQUENCY DISTRIBUTION (total unique: 470):
+    Features in >=5/10 runs: 6
+    Features in >=4/10 runs: 29
+    Features in >=3/10 runs: 101
+    Features in >=2/10 runs: 254
+    Features in >=1/10 runs: 470
+
+  CONSENSUS SUBSET EVALUATION:
+    k>=5:   6 features  | AUC=0.7633+/-0.0088  Acc=0.6965  F1=0.7272  MCC=0.3860
+    k>=4:  29 features  | AUC=0.8880+/-0.0051  Acc=0.8088  F1=0.8271  MCC=0.6138
+    k>=3: 101 features  | AUC=0.9077+/-0.0044  Acc=0.8321  F1=0.8471  MCC=0.6613
+    k>=2: 254 features  | AUC=0.9147+/-0.0024  Acc=0.8401  F1=0.8539  MCC=0.6776
+
+  BEST: k>=2, 254 features, AUC=0.9147
+    Acc=0.8401  F1=0.8539  MCC=0.6776
+
+  === SUMMARY ===
+  B3DB: 191 feat, AUC=0.9569, Acc=0.8847
+  Ames: 254 feat, AUC=0.9147, Acc=0.8401

@@ -1,0 +1,62 @@
+
+============================================================
+  B3DB
+============================================================
+  Loaded: 7800 samples x 1328 features | classes=[2847 4953]
+  Top-3 subsets: features=[98, 79, 49]  orig_AUCs=[0.9621, 0.96, 0.9596]
+
+  Tuning LGB on each subset (40 Optuna trials)...
+    Subset 1 (98 features)... tuned CV AUC = 0.9574
+    Subset 2 (79 features)... tuned CV AUC = 0.9571
+    Subset 3 (49 features)... tuned CV AUC = 0.9555
+
+  Tuning baseline LGB on ALL 1328 features... tuned baseline AUC = 0.9596
+
+  Ensemble evaluation (5-fold CV + threshold tuning)...
+  Baseline evaluation (5-fold CV + threshold tuning)...
+
+  ──────────────────────────────────────────────────────
+                            AUC      Acc       F1      MCC
+  ──────────────────────────────────────────────────────
+  OURS (ensemble)        0.9547   0.8858   0.9104   0.7530
+  ±                      0.0081   0.0117   0.0085   0.0264
+  BASELINE (tuned)       0.9558   0.8851   0.9104   0.7513
+  ──────────────────────────────────────────────────────
+  Features used: 75 of 1328 (5.6%)
+
+  Wilcoxon signed-rank tests (5-fold paired):
+    AUC : ❌ BEHIND     Δ=-0.0011  p=0.1875  → equivalent  (p>0.05)
+    Acc : ✅ OURS WINS  Δ=+0.0006  p=1.0000  → equivalent  (p>0.05)
+    F1  : ✅ OURS WINS  Δ=+0.0001  p=0.8125  → equivalent  (p>0.05)
+    MCC : ✅ OURS WINS  Δ=+0.0017  p=0.6250  → equivalent  (p>0.05)
+
+============================================================
+  Ames
+============================================================
+  Loaded: 7255 samples x 1280 features | classes=[3304 3951]
+  Top-3 subsets: features=[85, 92, 79]  orig_AUCs=[0.9123, 0.9084, 0.9022]
+
+  Tuning LGB on each subset (40 Optuna trials)...
+    Subset 1 (85 features)... tuned CV AUC = 0.9115
+    Subset 2 (92 features)... tuned CV AUC = 0.9111
+    Subset 3 (79 features)... tuned CV AUC = 0.9057
+
+  Tuning baseline LGB on ALL 1280 features... tuned baseline AUC = 0.9169
+
+  Ensemble evaluation (5-fold CV + threshold tuning)...
+  Baseline evaluation (5-fold CV + threshold tuning)...
+
+  ──────────────────────────────────────────────────────
+                            AUC      Acc       F1      MCC
+  ──────────────────────────────────────────────────────
+  OURS (ensemble)        0.9041   0.8284   0.8431   0.6547
+  ±                      0.0047   0.0093   0.0076   0.0188
+  BASELINE (tuned)       0.9071   0.8298   0.8430   0.6579
+  ──────────────────────────────────────────────────────
+  Features used: 85 of 1280 (6.6%)
+
+  Wilcoxon signed-rank tests (5-fold paired):
+    AUC : ❌ BEHIND     Δ=-0.0030  p=0.1875  → equivalent  (p>0.05)
+    Acc : ❌ BEHIND     Δ=-0.0014  p=0.8125  → equivalent  (p>0.05)
+    F1  : ✅ OURS WINS  Δ=+0.0001  p=1.0000  → equivalent  (p>0.05)
+    MCC : ❌ BEHIND     Δ=-0.0032  p=0.6250  → equivalent  (p>0.05)

@@ -1,0 +1,71 @@
+
+============================================================
+  B3DB
+============================================================
+  Loaded: X=(7800, 1328), y=(7800,), positives=4953/7800
+
+  Starting THDOA (input dim = 1328)...
+    [THDOA iter 10/50] reduced dim -> 313 | best fitness = 0.1625 | fitness calls so far = 220
+    [THDOA iter 20/50] reduced dim -> 263 | best fitness = 0.1625 | fitness calls so far = 420
+    [THDOA iter 30/50] reduced dim -> 174 | best fitness = 0.1625 | fitness calls so far = 620
+    [THDOA iter 40/50] reduced dim -> 171 | best fitness = 0.1625 | fitness calls so far = 820
+    [THDOA iter 50/50] reduced dim -> 160 | best fitness = 0.1625 | fitness calls so far = 1020
+  THDOA done in 2.71 min | reduced dim = 160 | fitness calls = 1020
+
+  Starting GWO (input dim = 160)...
+    [GWO iter 10/50] best fitness = 0.1596 | selected = 14 | fitness calls so far = 1350
+    [GWO iter 20/50] best fitness = 0.1487 | selected = 10 | fitness calls so far = 1650
+    [GWO iter 30/50] best fitness = 0.1448 | selected = 12 | fitness calls so far = 1950
+    [GWO iter 40/50] best fitness = 0.1457 | selected = 12 | fitness calls so far = 2250
+    [GWO iter 50/50] best fitness = 0.1457 | selected = 12 | fitness calls so far = 2550
+  GWO done in 2.14 min | selected after GWO = 12 | fitness calls = 1530
+
+  Starting final pruning...
+  Pruning done in 0.04 min | final selected = 9 | fitness calls = 0
+
+  --- B3DB SUMMARY ---
+  Total time      : 4.89 min
+    THDOA         : 2.71 min (1020 fitness calls)
+    GWO           : 2.14 min (1530 fitness calls)
+    Pruning       : 0.04 min (0 fitness calls)
+  Final features  : 9
+  Final accuracy  : 0.8599
+  Total fit calls : 2551
+
+============================================================
+  Ames
+============================================================
+  Loaded: X=(7255, 1280), y=(7255,), positives=3951/7255
+
+  Starting THDOA (input dim = 1280)...
+    [THDOA iter 10/50] reduced dim -> 537 | best fitness = 0.2093 | fitness calls so far = 220
+    [THDOA iter 20/50] reduced dim -> 328 | best fitness = 0.2093 | fitness calls so far = 420
+    [THDOA iter 30/50] reduced dim -> 294 | best fitness = 0.2093 | fitness calls so far = 620
+    [THDOA iter 40/50] reduced dim -> 250 | best fitness = 0.2093 | fitness calls so far = 820
+    [THDOA iter 50/50] reduced dim -> 250 | best fitness = 0.2093 | fitness calls so far = 1020
+  THDOA done in 2.59 min | reduced dim = 250 | fitness calls = 1020
+
+  Starting GWO (input dim = 250)...
+    [GWO iter 10/50] best fitness = 0.2040 | selected = 45 | fitness calls so far = 1350
+    [GWO iter 20/50] best fitness = 0.1988 | selected = 33 | fitness calls so far = 1650
+    [GWO iter 30/50] best fitness = 0.1915 | selected = 22 | fitness calls so far = 1950
+    [GWO iter 40/50] best fitness = 0.1861 | selected = 20 | fitness calls so far = 2250
+    [GWO iter 50/50] best fitness = 0.1842 | selected = 18 | fitness calls so far = 2550
+  GWO done in 1.47 min | selected after GWO = 18 | fitness calls = 1530
+
+  Starting final pruning...
+  Pruning done in 0.03 min | final selected = 17 | fitness calls = 0
+
+  --- Ames SUMMARY ---
+  Total time      : 4.08 min
+    THDOA         : 2.59 min (1020 fitness calls)
+    GWO           : 1.47 min (1530 fitness calls)
+    Pruning       : 0.03 min (0 fitness calls)
+  Final features  : 17
+  Final accuracy  : 0.8208
+  Total fit calls : 2551
+
+============================================================
+  GRAND TOTAL: 9.01 min for 1 seed × 2 datasets
+============================================================
+  Results saved to time_test_results.json

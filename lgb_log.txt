@@ -1,0 +1,386 @@
+============================================================
+  THDOA-CAMGWO: RF-AUC fitness + LightGBM evaluation
+  Runs=10 | THDOA=30i | CAMGWO=30i
+============================================================
+
+============================================================
+  B3DB — RF-AUC fitness + LGB eval
+  Baseline: AUC=0.9631 Acc=0.896
+============================================================
+  7800 compounds | 1328 features
+  Classes: [2847 4953]
+
+  Pre-filtering...
+  Search space: 621 features
+
+  ── Run 1/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0960 feat=121
+    THDOA 20/30 fit=0.0926 feat=120
+    THDOA 30/30 fit=0.0926 feat=121
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0934 feat=107
+    CAMGWO 20/30 fit=0.0921 feat=68
+    CAMGWO 30/30 fit=0.0892 feat=46
+  [Eval] LightGBM...
+
+  Features:49  AUC:0.9596(base:0.9631)  Acc:0.8942(base:0.896)  F1:0.9175  MCC:0.7705  Time:243s
+  ❌ Not beating yet
+  [Checkpoint 1/10]
+
+  ── Run 2/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0943 feat=152
+    THDOA 20/30 fit=0.0943 feat=134
+    THDOA 30/30 fit=0.0930 feat=130
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0927 feat=95
+    CAMGWO 20/30 fit=0.0904 feat=90
+    CAMGWO 30/30 fit=0.0895 feat=80
+  [Eval] LightGBM...
+
+  Features:79  AUC:0.9600(base:0.9631)  Acc:0.9013(base:0.896)  F1:0.9236  MCC:0.7851  Time:238s
+   ✅ Acc
+  [Checkpoint 2/10]
+
+  ── Run 3/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0947 feat=117
+    THDOA 20/30 fit=0.0925 feat=124
+    THDOA 30/30 fit=0.0925 feat=117
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0919 feat=90
+    CAMGWO 20/30 fit=0.0900 feat=118
+    CAMGWO 30/30 fit=0.0881 feat=78
+  [Eval] LightGBM...
+
+  Features:67  AUC:0.9552(base:0.9631)  Acc:0.8878(base:0.896)  F1:0.9129  MCC:0.7560  Time:246s
+  ❌ Not beating yet
+  [Checkpoint 3/10]
+
+  ── Run 4/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0930 feat=119
+    THDOA 20/30 fit=0.0930 feat=137
+    THDOA 30/30 fit=0.0923 feat=119
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0929 feat=98
+    CAMGWO 20/30 fit=0.0928 feat=101
+    CAMGWO 30/30 fit=0.0874 feat=72
+  [Eval] LightGBM...
+
+  Features:70  AUC:0.9547(base:0.9631)  Acc:0.8821(base:0.896)  F1:0.9089  MCC:0.7429  Time:244s
+  ❌ Not beating yet
+  [Checkpoint 4/10]
+
+  ── Run 5/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0942 feat=141
+    THDOA 20/30 fit=0.0942 feat=152
+    THDOA 30/30 fit=0.0942 feat=131
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0945 feat=81
+    CAMGWO 20/30 fit=0.0907 feat=132
+    CAMGWO 30/30 fit=0.0877 feat=46
+  [Eval] LightGBM...
+
+  Features:61  AUC:0.9585(base:0.9631)  Acc:0.8904(base:0.896)  F1:0.9140  MCC:0.7629  Time:247s
+  ❌ Not beating yet
+  [Checkpoint 5/10]
+
+  ── Run 6/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0967 feat=149
+    THDOA 20/30 fit=0.0936 feat=139
+    THDOA 30/30 fit=0.0936 feat=131
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0930 feat=90
+    CAMGWO 20/30 fit=0.0919 feat=68
+    CAMGWO 30/30 fit=0.0866 feat=89
+  [Eval] LightGBM...
+
+  Features:97  AUC:0.9460(base:0.9631)  Acc:0.8788(base:0.896)  F1:0.9059  MCC:0.7364  Time:242s
+  ❌ Not beating yet
+  [Checkpoint 6/10]
+
+  ── Run 7/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0956 feat=161
+    THDOA 20/30 fit=0.0929 feat=142
+    THDOA 30/30 fit=0.0929 feat=140
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0934 feat=88
+    CAMGWO 20/30 fit=0.0901 feat=89
+    CAMGWO 30/30 fit=0.0868 feat=40
+  [Eval] LightGBM...
+
+  Features:45  AUC:0.9411(base:0.9631)  Acc:0.8705(base:0.896)  F1:0.9002  MCC:0.7174  Time:242s
+  ❌ Not beating yet
+  [Checkpoint 7/10]
+
+  ── Run 8/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0958 feat=139
+    THDOA 20/30 fit=0.0947 feat=144
+    THDOA 30/30 fit=0.0932 feat=134
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0953 feat=143
+    CAMGWO 20/30 fit=0.0898 feat=74
+    CAMGWO 30/30 fit=0.0852 feat=96
+  [Eval] LightGBM...
+
+  Features:98  AUC:0.9621(base:0.9631)  Acc:0.9000(base:0.896)  F1:0.9212  MCC:0.7844  Time:239s
+   ✅ Acc
+  [Checkpoint 8/10]
+
+  ── Run 9/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.0946 feat=136
+    THDOA 20/30 fit=0.0945 feat=135
+    THDOA 30/30 fit=0.0932 feat=144
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0912 feat=101
+    CAMGWO 20/30 fit=0.0912 feat=97
+    CAMGWO 30/30 fit=0.0838 feat=38
+  [Eval] LightGBM...
+
+  Features:41  AUC:0.9531(base:0.9631)  Acc:0.8756(base:0.896)  F1:0.9037  MCC:0.7291  Time:244s
+  ❌ Not beating yet
+  [Checkpoint 9/10]
+
+  ── Run 10/10 ──────────────────────
+  [Stage 1] THDOA...
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+    THDOA 10/30 fit=0.0960 feat=145
+    THDOA 20/30 fit=0.0929 feat=141
+    THDOA 30/30 fit=0.0929 feat=161
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.0927 feat=83
+    CAMGWO 20/30 fit=0.0927 feat=94
+    CAMGWO 30/30 fit=0.0857 feat=77
+  [Eval] LightGBM...
+
+  Features:78  AUC:0.9506(base:0.9631)  Acc:0.8853(base:0.896)  F1:0.9108  MCC:0.7505  Time:247s
+  ❌ Not beating yet
+  [Checkpoint 10/10]
+
+============================================================
+  SUMMARY — B3DB
+============================================================
+  Accuracy     Mean:0.8866  Std:0.0097  Best:0.9013
+  AUC          Mean:0.9541  Std:0.0063  Best:0.9621
+  F1           Mean:0.9119  Std:0.0071  Best:0.9236
+  MCC          Mean:0.7535  Std:0.0216  Best:0.7851
+  Features   Mean:68.5  Reduction:94.8%
+  Baseline:  AUC=0.9631  Acc=0.896
+  ❌ Mean does not beat baseline
+  Saved: results_thdoa_lgb/b3db_results.json
+
+============================================================
+  Ames — RF-AUC fitness + LGB eval
+  Baseline: AUC=0.8998 Acc=0.8209
+============================================================
+  7255 compounds | 1280 features
+  Classes: [3304 3951]
+
+  Pre-filtering...
+  Search space: 600 features
+
+  ── Run 1/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1785 feat=184
+    THDOA 20/30 fit=0.1785 feat=170
+    THDOA 30/30 fit=0.1785 feat=148
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1730 feat=118
+    CAMGWO 20/30 fit=0.1730 feat=99
+    CAMGWO 30/30 fit=0.1618 feat=83
+  [Eval] LightGBM...
+
+  Features:96  AUC:0.8975(base:0.8998)  Acc:0.8277(base:0.8209)  F1:0.8438  MCC:0.6521  Time:327s
+   ✅ Acc
+  [Checkpoint 1/10]
+
+  ── Run 2/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1794 feat=164
+    THDOA 20/30 fit=0.1794 feat=164
+    THDOA 30/30 fit=0.1794 feat=155
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1764 feat=97
+    CAMGWO 20/30 fit=0.1727 feat=146
+    CAMGWO 30/30 fit=0.1698 feat=96
+  [Eval] LightGBM...
+
+  Features:92  AUC:0.9084(base:0.8998)  Acc:0.8339(base:0.8209)  F1:0.8450  MCC:0.6666  Time:327s
+  ✅ BEATS BASELINE ON BOTH
+  [Checkpoint 2/10]
+
+  ── Run 3/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1784 feat=157
+    THDOA 20/30 fit=0.1784 feat=155
+    THDOA 30/30 fit=0.1784 feat=147
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1736 feat=141
+    CAMGWO 20/30 fit=0.1736 feat=143
+    CAMGWO 30/30 fit=0.1726 feat=98
+  [Eval] LightGBM...
+
+  Features:85  AUC:0.9123(base:0.8998)  Acc:0.8415(base:0.8209)  F1:0.8564  MCC:0.6799  Time:420s
+  ✅ BEATS BASELINE ON BOTH
+  [Checkpoint 3/10]
+
+  ── Run 4/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1742 feat=154
+    THDOA 20/30 fit=0.1742 feat=146
+    THDOA 30/30 fit=0.1742 feat=166
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1727 feat=93
+    CAMGWO 20/30 fit=0.1727 feat=93
+    CAMGWO 30/30 fit=0.1665 feat=55
+  [Eval] LightGBM...
+
+  Features:58  AUC:0.8888(base:0.8998)  Acc:0.8201(base:0.8209)  F1:0.8317  MCC:0.6392  Time:332s
+  ❌ Not beating yet
+  [Checkpoint 4/10]
+
+  ── Run 5/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1776 feat=163
+    THDOA 20/30 fit=0.1776 feat=166
+    THDOA 30/30 fit=0.1776 feat=168
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1783 feat=162
+    CAMGWO 20/30 fit=0.1752 feat=108
+    CAMGWO 30/30 fit=0.1708 feat=90
+  [Eval] LightGBM...
+
+  Features:106  AUC:0.8932(base:0.8998)  Acc:0.8153(base:0.8209)  F1:0.8312  MCC:0.6273  Time:326s
+  ❌ Not beating yet
+  [Checkpoint 5/10]
+
+  ── Run 6/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1780 feat=160
+    THDOA 20/30 fit=0.1780 feat=177
+    THDOA 30/30 fit=0.1780 feat=156
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1753 feat=166
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+    CAMGWO 20/30 fit=0.1723 feat=77
+    CAMGWO 30/30 fit=0.1697 feat=99
+  [Eval] LightGBM...
+
+  Features:94  AUC:0.8967(base:0.8998)  Acc:0.8298(base:0.8209)  F1:0.8430  MCC:0.6572  Time:328s
+   ✅ Acc
+  [Checkpoint 6/10]
+
+  ── Run 7/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1773 feat=158
+    THDOA 20/30 fit=0.1773 feat=155
+    THDOA 30/30 fit=0.1773 feat=157
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1731 feat=139
+    CAMGWO 20/30 fit=0.1731 feat=163
+    CAMGWO 30/30 fit=0.1703 feat=51
+  [Eval] LightGBM...
+
+  Features:66  AUC:0.8910(base:0.8998)  Acc:0.8167(base:0.8209)  F1:0.8310  MCC:0.6307  Time:326s
+  ❌ Not beating yet
+  [Checkpoint 7/10]
+
+  ── Run 8/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1791 feat=169
+    THDOA 20/30 fit=0.1791 feat=160
+    THDOA 30/30 fit=0.1791 feat=150
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1746 feat=79
+    CAMGWO 20/30 fit=0.1703 feat=72
+    CAMGWO 30/30 fit=0.1688 feat=90
+  [Eval] LightGBM...
+
+  Features:86  AUC:0.8784(base:0.8998)  Acc:0.8001(base:0.8209)  F1:0.8129  MCC:0.5991  Time:323s
+  ❌ Not beating yet
+  [Checkpoint 8/10]
+
+  ── Run 9/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1770 feat=157
+    THDOA 20/30 fit=0.1770 feat=167
+    THDOA 30/30 fit=0.1770 feat=175
+  [Stage 2] CAMGWO...
+    CAMGWO 10/30 fit=0.1766 feat=82
+    CAMGWO 20/30 fit=0.1746 feat=153
+    CAMGWO 30/30 fit=0.1647 feat=87
+  [Eval] LightGBM...
+
+  Features:98  AUC:0.8985(base:0.8998)  Acc:0.8305(base:0.8209)  F1:0.8441  MCC:0.6583  Time:326s
+   ✅ Acc
+  [Checkpoint 9/10]
+
+  ── Run 10/10 ──────────────────────
+  [Stage 1] THDOA...
+    THDOA 10/30 fit=0.1775 feat=180
+    THDOA 20/30 fit=0.1775 feat=175
+    THDOA 30/30 fit=0.1775 feat=172
+  [Stage 2] CAMGWO...
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/parallel.py:144: UserWarning: `sklearn.utils.parallel.delayed` should be used with `sklearn.utils.parallel.Parallel` to make it possible to propagate the scikit-learn configuration of the current thread to the joblib workers.
+  warnings.warn(
+    CAMGWO 10/30 fit=0.1769 feat=178
+    CAMGWO 20/30 fit=0.1676 feat=70
+    CAMGWO 30/30 fit=0.1676 feat=70
+  [Eval] LightGBM...
+
+  Features:79  AUC:0.9022(base:0.8998)  Acc:0.8263(base:0.8209)  F1:0.8399  MCC:0.6502  Time:324s
+  ✅ BEATS BASELINE ON BOTH
+  [Checkpoint 10/10]
+
+============================================================
+  SUMMARY — Ames
+============================================================
+  Accuracy     Mean:0.8242  Std:0.0110  Best:0.8415
+  AUC          Mean:0.8967  Std:0.0093  Best:0.9123
+  F1           Mean:0.8379  Std:0.0112  Best:0.8564
+  MCC          Mean:0.6461  Std:0.0218  Best:0.6799
+  Features   Mean:86.0  Reduction:93.3%
+  Baseline:  AUC=0.8998  Acc=0.8209
+  ❌ Mean does not beat baseline
+  Saved: results_thdoa_lgb/ames_results.json

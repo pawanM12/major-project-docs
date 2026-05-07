@@ -1,0 +1,224 @@
+
+============================================================
+  THDOA-CAMGWO — ABLATION STUDY
+  4 variants × 10 runs each
+  Datasets: B3DB + Ames
+  Estimated time: 3-4 hours
+  Checkpoint saved after every run
+============================================================
+
+============================================================
+  ABLATION — B3DB
+============================================================
+  Loading b3db_preprocessed.csv ...
+    Compounds: 7800 | Features: 1328
+
+  Run 1/10:
+    THDOA_only     : KNN=0.8558 | RF AUC=0.9629 | feat=296 | time=523s
+    CAMGWO_only    : KNN=0.8519 | RF AUC=0.9639 | feat=118 | time=528s
+    No_Pruning     : KNN=0.8560 | RF AUC=0.9604 | feat=87 | time=921s
+    Full           : KNN=0.8590 | RF AUC=0.9609 | feat=83 | time=869s
+
+  Run 2/10:
+    THDOA_only     : KNN=0.8583 | RF AUC=0.9605 | feat=284 | time=395s
+    CAMGWO_only    : KNN=0.8506 | RF AUC=0.9613 | feat=81 | time=419s
+    No_Pruning     : KNN=0.8528 | RF AUC=0.9585 | feat=130 | time=893s
+    Full           : KNN=0.8544 | RF AUC=0.9601 | feat=107 | time=561s
+
+  Run 3/10:
+    THDOA_only     : KNN=0.8571 | RF AUC=0.9619 | feat=287 | time=154s
+    CAMGWO_only    : KNN=0.8546 | RF AUC=0.9581 | feat=70 | time=172s
+    No_Pruning     : KNN=0.8514 | RF AUC=0.9574 | feat=87 | time=322s
+    Full           : KNN=0.8596 | RF AUC=0.9574 | feat=77 | time=326s
+
+  Run 4/10:
+    THDOA_only     : KNN=0.8562 | RF AUC=0.9590 | feat=284 | time=161s
+    CAMGWO_only    : KNN=0.8504 | RF AUC=0.9557 | feat=74 | time=175s
+    No_Pruning     : KNN=0.8576 | RF AUC=0.9584 | feat=121 | time=320s
+    Full           : KNN=0.8621 | RF AUC=0.9572 | feat=90 | time=339s
+
+  Run 5/10:
+    THDOA_only     : KNN=0.8496 | RF AUC=0.9647 | feat=314 | time=154s
+    CAMGWO_only    : KNN=0.8554 | RF AUC=0.9637 | feat=143 | time=167s
+    No_Pruning     : KNN=0.8558 | RF AUC=0.9639 | feat=115 | time=318s
+    Full           : KNN=0.8545 | RF AUC=0.9641 | feat=80 | time=332s
+
+  Run 6/10:
+    THDOA_only     : KNN=0.8567 | RF AUC=0.9525 | feat=303 | time=159s
+    CAMGWO_only    : KNN=0.8463 | RF AUC=0.9526 | feat=94 | time=221s
+    No_Pruning     : KNN=0.8490 | RF AUC=0.9519 | feat=75 | time=891s
+    Full           : KNN=0.8546 | RF AUC=0.9501 | feat=59 | time=965s
+
+  Run 7/10:
+    THDOA_only     : KNN=0.8494 | RF AUC=0.9556 | feat=319 | time=397s
+    CAMGWO_only    : KNN=0.8550 | RF AUC=0.9539 | feat=111 | time=427s
+    No_Pruning     : KNN=0.8538 | RF AUC=0.9497 | feat=74 | time=809s
+    Full           : KNN=0.8564 | RF AUC=0.9507 | feat=61 | time=882s
+
+  Run 8/10:
+    THDOA_only     : KNN=0.8523 | RF AUC=0.9660 | feat=286 | time=424s
+    CAMGWO_only    : KNN=0.8529 | RF AUC=0.9640 | feat=112 | time=494s
+    No_Pruning     : KNN=0.8562 | RF AUC=0.9649 | feat=94 | time=838s
+    Full           : KNN=0.8508 | RF AUC=0.9655 | feat=90 | time=862s
+
+  Run 9/10:
+    THDOA_only     : KNN=0.8505 | RF AUC=0.9558 | feat=285 | time=391s
+    CAMGWO_only    : KNN=0.8532 | RF AUC=0.9536 | feat=108 | time=443s
+    No_Pruning     : KNN=0.8529 | RF AUC=0.9534 | feat=120 | time=993s
+    Full           : KNN=0.8562 | RF AUC=0.9529 | feat=110 | time=723s
+
+  Run 10/10:
+    THDOA_only     : KNN=0.8524 | RF AUC=0.9546 | feat=305 | time=155s
+    CAMGWO_only    : KNN=0.8529 | RF AUC=0.9541 | feat=129 | time=166s
+    No_Pruning     : KNN=0.8544 | RF AUC=0.9531 | feat=70 | time=316s
+    Full           : KNN=0.8555 | RF AUC=0.9538 | feat=61 | time=1115s
+
+  ── Wilcoxon Tests (KNN Accuracy) ──────────────────────────
+    Full vs THDOA_only     : p=0.0645  ❌ not significant
+    Full vs CAMGWO_only    : p=0.0137  ✅ p<0.05 SIGNIFICANT
+    Full vs No_Pruning     : p=0.0840  ❌ not significant
+
+  ── Wilcoxon Tests (RF AUC) ────────────────────────────────
+    Full vs THDOA_only     : p=0.0020  ✅ p<0.05 SIGNIFICANT
+    Full vs CAMGWO_only    : p=0.2324  ❌ not significant
+    Full vs No_Pruning     : p=0.5566  ❌ not significant
+
+  ── Ablation Summary — B3DB ──────────────────────
+  Variant               KNN Acc     RF AUC   Features
+  --------------------------------------------------
+  THDOA_only        : 0.8538±0.0032  0.9594±0.0043     296.3
+  CAMGWO_only       : 0.8523±0.0026  0.9581±0.0045     104.0
+  No_Pruning        : 0.8540±0.0024  0.9572±0.0048      97.3
+  Full              : 0.8563±0.0030  0.9573±0.0051      81.8 ← YOUR ALGORITHM
+
+  Saved: results_ablation/b3db_ablation.json
+
+============================================================
+  ABLATION — Ames
+============================================================
+  Loading ames_preprocessed.csv ...
+    Compounds: 7255 | Features: 1280
+
+  Run 1/10:
+    THDOA_only     : KNN=0.7768 | RF AUC=0.8988 | feat=366 | time=462s
+    CAMGWO_only    : KNN=0.7779 | RF AUC=0.8962 | feat=141 | time=462s
+    No_Pruning     : KNN=0.7599 | RF AUC=0.8832 | feat=78 | time=975s
+    Full           : KNN=0.7649 | RF AUC=0.8801 | feat=70 | time=1026s
+
+  Run 2/10:
+    THDOA_only     : KNN=0.7766 | RF AUC=0.9059 | feat=341 | time=467s
+    CAMGWO_only    : KNN=0.7756 | RF AUC=0.9085 | feat=123 | time=441s
+    No_Pruning     : KNN=0.7778 | RF AUC=0.9070 | feat=117 | time=923s
+    Full           : KNN=0.7846 | RF AUC=0.9056 | feat=70 | time=941s
+
+  Run 3/10:
+    THDOA_only     : KNN=0.7768 | RF AUC=0.9216 | feat=337 | time=470s
+    CAMGWO_only    : KNN=0.7563 | RF AUC=0.9125 | feat=109 | time=438s
+    No_Pruning     : KNN=0.7755 | RF AUC=0.9145 | feat=209 | time=910s
+    Full           : KNN=0.7828 | RF AUC=0.9128 | feat=199 | time=1108s
+
+  Run 4/10:
+    THDOA_only     : KNN=0.7818 | RF AUC=0.9030 | feat=410 | time=458s
+    CAMGWO_only    : KNN=0.7731 | RF AUC=0.9001 | feat=196 | time=443s
+    No_Pruning     : KNN=0.7733 | RF AUC=0.9009 | feat=156 | time=896s
+    Full           : KNN=0.7775 | RF AUC=0.9051 | feat=135 | time=987s
+
+  Run 5/10:
+    THDOA_only     : KNN=0.7792 | RF AUC=0.9055 | feat=348 | time=455s
+    CAMGWO_only    : KNN=0.7735 | RF AUC=0.9036 | feat=168 | time=438s
+    No_Pruning     : KNN=0.7877 | RF AUC=0.9022 | feat=158 | time=905s
+    Full           : KNN=0.7968 | RF AUC=0.9034 | feat=149 | time=1015s
+
+  Run 6/10:
+    THDOA_only     : KNN=0.7766 | RF AUC=0.8984 | feat=337 | time=453s
+    CAMGWO_only    : KNN=0.7683 | RF AUC=0.8917 | feat=123 | time=433s
+    No_Pruning     : KNN=0.7760 | RF AUC=0.8878 | feat=87 | time=904s
+    Full           : KNN=0.7755 | RF AUC=0.8871 | feat=75 | time=921s
+
+  Run 7/10:
+    THDOA_only     : KNN=0.7687 | RF AUC=0.9121 | feat=367 | time=457s
+    CAMGWO_only    : KNN=0.7749 | RF AUC=0.9098 | feat=139 | time=433s
+    No_Pruning     : KNN=0.7837 | RF AUC=0.9072 | feat=92 | time=897s
+    Full           : KNN=0.7781 | RF AUC=0.9092 | feat=87 | time=943s
+
+  Run 8/10:
+    THDOA_only     : KNN=0.7848 | RF AUC=0.8968 | feat=348 | time=457s
+    CAMGWO_only    : KNN=0.7708 | RF AUC=0.8882 | feat=151 | time=436s
+    No_Pruning     : KNN=0.7631 | RF AUC=0.8844 | feat=114 | time=898s
+    Full           : KNN=0.7684 | RF AUC=0.8771 | feat=91 | time=962s
+
+  Run 9/10:
+    THDOA_only     : KNN=0.7763 | RF AUC=0.9080 | feat=383 | time=457s
+    CAMGWO_only    : KNN=0.7711 | RF AUC=0.9038 | feat=206 | time=445s
+    No_Pruning     : KNN=0.7675 | RF AUC=0.8900 | feat=63 | time=879s
+    Full           : KNN=0.7679 | RF AUC=0.8907 | feat=52 | time=894s
+
+  Run 10/10:
+    THDOA_only     : KNN=0.7799 | RF AUC=0.9102 | feat=371 | time=461s
+    CAMGWO_only    : KNN=0.7762 | RF AUC=0.9011 | feat=128 | time=449s
+    No_Pruning     : KNN=0.7723 | RF AUC=0.9037 | feat=135 | time=888s
+    Full           : KNN=0.7749 | RF AUC=0.9022 | feat=128 | time=978s
+
+  ── Wilcoxon Tests (KNN Accuracy) ──────────────────────────
+    Full vs THDOA_only     : p=0.9219  ❌ not significant
+    Full vs CAMGWO_only    : p=0.2324  ❌ not significant
+    Full vs No_Pruning     : p=0.0645  ❌ not significant
+
+  ── Wilcoxon Tests (RF AUC) ────────────────────────────────
+    Full vs THDOA_only     : p=0.0098  ✅ p<0.05 SIGNIFICANT
+    Full vs CAMGWO_only    : p=0.1602  ❌ not significant
+    Full vs No_Pruning     : p=0.4922  ❌ not significant
+
+  ── Ablation Summary — Ames ──────────────────────
+  Variant               KNN Acc     RF AUC   Features
+  --------------------------------------------------
+  THDOA_only        : 0.7778±0.0040  0.9060±0.0071     360.8
+  CAMGWO_only       : 0.7718±0.0058  0.9015±0.0074     148.4
+  No_Pruning        : 0.7737±0.0082  0.8981±0.0103     120.9
+  Full              : 0.7771±0.0089  0.8973±0.0119     105.6 ← YOUR ALGORITHM
+
+  Saved: results_ablation/ames_ablation.json
+
+
+============================================================
+  ABLATION RESULTS SUMMARY
+============================================================
+
+  B3DB:
+  Variant                 KNN Acc       RF AUC   Features
+  -------------------------------------------------------
+  THDOA_only        : 0.8538±0.0032  0.9594±0.0043     296.3
+  CAMGWO_only       : 0.8523±0.0026  0.9581±0.0045     104.0
+  No_Pruning        : 0.8540±0.0024  0.9572±0.0048      97.3
+  Full              : 0.8563±0.0030  0.9573±0.0051      81.8 ★
+
+  Wilcoxon p-values (KNN Acc):
+    ❌ full_vs_THDOA_only: p=0.0645
+    ✅ full_vs_CAMGWO_only: p=0.0137
+    ❌ full_vs_No_Pruning: p=0.084
+
+  Wilcoxon p-values (RF AUC):
+    ✅ full_vs_THDOA_only: p=0.002
+    ❌ full_vs_CAMGWO_only: p=0.2324
+    ❌ full_vs_No_Pruning: p=0.5566
+
+  Ames:
+  Variant                 KNN Acc       RF AUC   Features
+  -------------------------------------------------------
+  THDOA_only        : 0.7778±0.0040  0.9060±0.0071     360.8
+  CAMGWO_only       : 0.7718±0.0058  0.9015±0.0074     148.4
+  No_Pruning        : 0.7737±0.0082  0.8981±0.0103     120.9
+  Full              : 0.7771±0.0089  0.8973±0.0119     105.6 ★
+
+  Wilcoxon p-values (KNN Acc):
+    ❌ full_vs_THDOA_only: p=0.9219
+    ❌ full_vs_CAMGWO_only: p=0.2324
+    ❌ full_vs_No_Pruning: p=0.0645
+
+  Wilcoxon p-values (RF AUC):
+    ✅ full_vs_THDOA_only: p=0.0098
+    ❌ full_vs_CAMGWO_only: p=0.1602
+    ❌ full_vs_No_Pruning: p=0.4922
+
+  Total runtime: 13.2 hours
+  Results saved: results_ablation/

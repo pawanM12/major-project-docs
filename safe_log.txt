@@ -1,0 +1,140 @@
+
+============================================================
+  SAFE-FS + SOFT VOTING ENSEMBLE
+  RF + XGBoost + LightGBM on SAFE-FS selected features
+  Runs=3 | THDOA=10i | CAMGWO=10i
+  Prefilter: all post-correlation features
+  Fitness: RF-AUC | Eval: Ensemble AUC
+============================================================
+
+============================================================
+  DATASET: B3DB
+============================================================
+  Loading b3db_preprocessed.csv...
+    7800 compounds | 1328 features
+    Classes: [2847 4953] (pos=63.5%)
+
+  [Stage 0] Pre-filtering 1328 features...
+    After variance filter: 292
+    After correlation filter: 147
+    Search space: 147 features
+    Pre-filter time: 4.5s
+
+  ── Run 1/3 ──────────────────────
+  [Stage 1] THDOA RF (10a, 10i)...
+    THDOA 5/10 fit=0.1037 feat=43
+    THDOA 10/10 fit=0.1007 feat=40
+  ✓ S1: fit=0.1007 feat=31 15s
+  [Stage 2] CAMGWO (3×5, 10i)...
+    CAMGWO 5/10 fit=0.1039 feat=21
+    CAMGWO 10/10 fit=0.0998 feat=23
+  ✓ S2: fit=0.0998 feat=32 29s
+  [Stage 3] SHAP pruning...
+    SHAP: 32 → 27 features
+  [Eval] Soft Voting Ensemble (RF+XGB+LGB)...
+  ✓ Eval: 1s
+
+  ┌────────────────────────────────────────────────┐
+  │  RUN 1 — ENSEMBLE RESULTS                    │
+  ├────────────────────────────────────────────────┤
+  │  Features   :   27 / 147                     │
+  │  Accuracy   : 0.8885                       │
+  │  AUC (ens)  : 0.9570  (RF:0.9593 XGB:0.9516)  │
+  │  F1         : 0.9119                       │
+  │  MCC        : 0.7599                       │
+  │  Time       :    49s                       │
+  └────────────────────────────────────────────────┘
+  Baseline  → Acc=0.896, AUC=0.963
+  ❌ Does not beat baseline yet
+
+  [Checkpoint — run 1/3]
+
+  ── Run 2/3 ──────────────────────
+  [Stage 1] THDOA RF (10a, 10i)...
+    THDOA 5/10 fit=0.1022 feat=36
+    THDOA 10/10 fit=0.1022 feat=43
+  ✓ S1: fit=0.1022 feat=26 14s
+  [Stage 2] CAMGWO (3×5, 10i)...
+    CAMGWO 5/10 fit=0.1044 feat=38
+    CAMGWO 10/10 fit=0.0987 feat=24
+  ✓ S2: fit=0.0987 feat=24 30s
+  [Stage 3] SHAP pruning...
+    SHAP: 24 → 20 features
+  [Eval] Soft Voting Ensemble (RF+XGB+LGB)...
+  ✓ Eval: 1s
+
+  ┌────────────────────────────────────────────────┐
+  │  RUN 2 — ENSEMBLE RESULTS                    │
+  ├────────────────────────────────────────────────┤
+  │  Features   :   20 / 147                     │
+  │  Accuracy   : 0.8821                       │
+  │  AUC (ens)  : 0.9511  (RF:0.9567 XGB:0.9432)  │
+  │  F1         : 0.9089                       │
+  │  MCC        : 0.7429                       │
+  │  Time       :    48s                       │
+  └────────────────────────────────────────────────┘
+  Baseline  → Acc=0.896, AUC=0.963
+  ❌ Does not beat baseline yet
+
+  [Checkpoint — run 2/3]
+
+  ── Run 3/3 ──────────────────────
+  [Stage 1] THDOA RF (10a, 10i)...
+    THDOA 5/10 fit=0.1026 feat=43
+    THDOA 10/10 fit=0.1021 feat=36
+  ✓ S1: fit=0.1021 feat=47 14s
+  [Stage 2] CAMGWO (3×5, 10i)...
+    CAMGWO 5/10 fit=0.1034 feat=39
+    CAMGWO 10/10 fit=0.1000 feat=35
+  ✓ S2: fit=0.1000 feat=29 30s
+  [Stage 3] SHAP pruning...
+    SHAP: 29 → 24 features
+  [Eval] Soft Voting Ensemble (RF+XGB+LGB)...
+  ✓ Eval: 1s
+
+  ┌────────────────────────────────────────────────┐
+  │  RUN 3 — ENSEMBLE RESULTS                    │
+  ├────────────────────────────────────────────────┤
+  │  Features   :   24 / 147                     │
+  │  Accuracy   : 0.8808                       │
+  │  AUC (ens)  : 0.9520  (RF:0.9543 XGB:0.9445)  │
+  │  F1         : 0.9070                       │
+  │  MCC        : 0.7412                       │
+  │  Time       :    48s                       │
+  └────────────────────────────────────────────────┘
+  Baseline  → Acc=0.896, AUC=0.963
+  ❌ Does not beat baseline yet
+
+  [Checkpoint — run 3/3]
+
+============================================================
+  FINAL SUMMARY — B3DB
+============================================================
+  Metric             Mean      Std     Best
+  ------------------------------------------
+  Accuracy         0.8838   0.0034   0.8885
+  AUC (ens)        0.9534   0.0026   0.9570
+  Sensitivity      0.9169     N/A      N/A 
+  Specificity      0.8260     N/A      N/A 
+  Precision        0.9019     N/A      N/A 
+  F1               0.9093   0.0020   0.9119
+  MCC              0.7480   0.0084   0.7599
+
+  Features: 23.7 ± 2.9 / 1328 (98.2% reduction)
+
+  Baseline → RF+all: Acc=0.896, AUC=0.963
+  ❌ AUC=0.9534 vs 0.963 | Acc=0.8838 vs 0.896
+  Saved: results_safe_ensemble/b3db_results.json
+
+
+============================================================
+  FINAL RESULTS — SAFE-FS + ENSEMBLE
+============================================================
+  Dataset       Acc      AUC       F1      MCC   Feats
+  ----------------------------------------------------
+  B3DB       0.8838   0.9534   0.9093   0.7480    23.7
+
+  RF+all baseline: Acc=0.896, AUC=0.963
+  LDA-RASAR:       Acc=0.781, AUC=0.840
+
+  Total: 3 min | results_safe_ensemble/
