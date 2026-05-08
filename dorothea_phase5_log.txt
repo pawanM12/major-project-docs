@@ -1,0 +1,23 @@
+  X_train=(800, 100000)  X_valid=(350, 100000)
+  y_train pos=78  y_valid pos=34
+  PILOT_OURS  : 5 feats
+  CHI2_5000   : 5000 feats
+  NO_SELECTION: 100000 feats
+
+[Phase 5 - A] PILOT_OURS
+  [PILOT_OURS] tuning  X_train=(800, 5)  X_valid=(350, 5)
+  [PILOT_OURS] best CV-AUC=0.8490  params={'n_estimators': 207, 'learning_rate': 0.025210806298029406, 'num_leaves': 127, 'min_child_samples': 10, 'reg_alpha': 1.6887164881552477, 'reg_lambda': 4.74911531399856}
+  [PILOT_OURS] valid AUC=0.7936 BAcc=0.7883 F1=0.6176 MCC=0.5765  TP=21 FP=13 TN=303 FN=13
+
+[Phase 5 - C] CHI2_5000
+  [CHI2_5000] tuning  X_train=(800, 5000)  X_valid=(350, 5000)
+  [CHI2_5000] best CV-AUC=0.9416  params={'n_estimators': 589, 'learning_rate': 0.037654647628178245, 'num_leaves': 61, 'min_child_samples': 5, 'reg_alpha': 0.23127954764067898, 'reg_lambda': 0.41418089811771597}
+  [CHI2_5000] valid AUC=0.8871 BAcc=0.7830 F1=0.6557 MCC=0.6283  TP=20 FP=7 TN=309 FN=14
+
+[Phase 5 - B] NO_SELECTION (all 100K)
+  [NO_SELECTION] tuning  X_train=(800, 100000)  X_valid=(350, 100000)
+  [NO_SELECTION] best CV-AUC=0.8527  params={'n_estimators': 287, 'learning_rate': 0.17254716573280354, 'num_leaves': 97, 'min_child_samples': 32, 'reg_alpha': 0.003776663327107336, 'reg_lambda': 0.0037758875456826873}
+  [NO_SELECTION] valid AUC=0.8214 BAcc=0.7405 F1=0.5965 MCC=0.5749  TP=17 FP=6 TN=310 FN=17
+
+[Decision] {'go': False, 'n_seeds': 0, 'rationale': 'pilot_auc 0.7936 < chi2_auc 0.8871 - 0.015 -> abort wrapper, write failure report'}
+  Saved dorothea_pilot_eval.json  (2.3 min)

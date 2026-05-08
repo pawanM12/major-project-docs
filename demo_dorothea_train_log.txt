@@ -1,0 +1,12 @@
+[dorothea] start 04:05:24
+[dorothea] X_train sparse (800, 100000), k1 (6393,)
+[dorothea] X_sub dense (800, 6393), mem 20.5 MB
+[dorothea] STACKING attempt (budget 1200s)
+[dorothea] LGBM tuned cv-auc=0.9349 in 21s
+[dorothea] XGB  tuned cv-auc=0.9379 in 163s
+[dorothea] RF   tuned cv-auc=0.9698 in 59s
+[dorothea] StackingClassifier fitted in 20s
+[dorothea] STACKING success.
+[dorothea] saved demo_dorothea_model.pkl (2.08 MB), is_stacking=True
+[dorothea] verify: proba on valid row 0 = 0.1141 (true=0)
+[dorothea] total time 263s

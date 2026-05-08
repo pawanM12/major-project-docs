@@ -1,0 +1,29 @@
+{
+  "tag": "v2a",
+  "completed_seeds": [
+    42,
+    123,
+    456
+  ],
+  "n_seeds": 3,
+  "selection_sizes": {
+    "42": 5,
+    "123": 7,
+    "456": 6
+  },
+  "selection_size_mean": 6.0,
+  "selection_size_std": 0.816496580927726,
+  "n_unique_union": 15,
+  "n_consensus_k1": 15,
+  "n_consensus_k2": 3,
+  "n_consensus_k3": 0,
+  "pairwise_jaccards": [
+    0.09090909090909091,
+    0.2222222222222222,
+    0.0
+  ],
+  "mean_pairwise_jaccard": 0.10437710437710439,
+  "random_baseline_jaccard": 0.0006003602161296778,
+  "stability_ratio": 173.8574635241302,
+  "n_filtered_space": 5000
+}

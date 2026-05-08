@@ -1,0 +1,9 @@
+  v3 seed 42: 2949 features
+  v3 seed 123: 2416 features
+  v3 seed 456: 3285 features
+  Union (k=1):     6393
+  k=2 consensus:   2015
+  k=3 consensus:   242
+  Mean pairwise J: 0.168095267768177
+  Random baseline: 0.168452
+  Stability ratio: 0.9978834681960564

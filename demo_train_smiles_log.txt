@@ -1,0 +1,20 @@
+
+[b3db] loading b3db_preprocessed.csv ...
+[b3db] shape=(7800, 1330)
+[b3db] feature_columns: 1328 (expected 1328)
+[b3db] X=(7800, 1328), y=(7800,), pos=4953/7800
+[b3db] trained in 85.3s
+[b3db] saved demo_b3db_model.pkl (2.86 MB)
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[b3db] verify: proba on row 0 = 0.0037 (true=0)
+
+[ames] loading ames_preprocessed.csv ...
+[ames] shape=(7255, 1282)
+[ames] feature_columns: 1280 (expected 1280)
+[ames] X=(7255, 1280), y=(7255,), pos=3951/7255
+[ames] trained in 65.7s
+[ames] saved demo_ames_model.pkl (2.84 MB)
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[ames] verify: proba on row 0 = 0.9975 (true=1)

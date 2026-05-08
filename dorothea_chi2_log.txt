@@ -1,0 +1,31 @@
+[Phase 2] Chi2 filter (started 19:28:57)
+  X_train: (800, 100000)  y_train: (800,)
+  Chi2: NaN scores=11881 (all-zero columns), finite=88119
+  Features retained: 5000
+  Real:probe in selected = 2485:2515  (ratio 0.988)
+  WARN: real:probe close to 50/50 — chi2 signal may be weak on this data.
+  Top 20 chi2 scores:
+     1. feat    411 (real): score=278.1525
+     2. feat  25761 (real): score=271.6286
+     3. feat  75363 (probe): score=245.3720
+     4. feat   2525 (real): score=230.0473
+     5. feat  92538 (probe): score=228.5726
+     6. feat  80130 (probe): score=209.2483
+     7. feat  33875 (real): score=208.6540
+     8. feat  81609 (probe): score=198.8020
+     9. feat  44379 (real): score=189.9295
+    10. feat  45473 (real): score=187.5064
+    11. feat  40075 (real): score=185.9132
+    12. feat  15129 (real): score=185.9132
+    13. feat  98300 (probe): score=183.0223
+    14. feat  30727 (real): score=178.7463
+    15. feat  50183 (probe): score=176.0239
+    16. feat  28051 (real): score=165.6595
+    17. feat  89869 (probe): score=157.8816
+    18. feat  51397 (probe): score=155.8059
+    19. feat  50521 (probe): score=154.8315
+    20. feat  80018 (probe): score=150.7140
+  Selected score stats: min=11.0446  median=18.5128  max=278.1525
+
+  Saved dorothea_filter_indices.npy
+[Phase 2] Done in 0.2s

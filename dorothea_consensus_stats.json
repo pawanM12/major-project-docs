@@ -1,0 +1,28 @@
+{
+  "completed_seeds": [
+    42,
+    123,
+    456
+  ],
+  "n_seeds": 3,
+  "selection_sizes": {
+    "42": 5,
+    "123": 5,
+    "456": 6
+  },
+  "selection_size_mean": 5.333333333333333,
+  "selection_size_std": 0.4714045207910317,
+  "n_unique_union": 13,
+  "n_consensus_k1": 13,
+  "n_consensus_k2": 3,
+  "n_consensus_k3": 0,
+  "pairwise_jaccards": [
+    0.1111111111111111,
+    0.2222222222222222,
+    0.0
+  ],
+  "mean_pairwise_jaccard": 0.1111111111111111,
+  "random_baseline_jaccard": 0.0005336179295624333,
+  "stability_ratio": 208.2222222222222,
+  "n_filtered_space": 5000
+}

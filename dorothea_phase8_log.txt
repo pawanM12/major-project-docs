@@ -1,0 +1,33 @@
+  CHI2_5000   : 5000
+  CONSENSUS_K1: 13
+  CONSENSUS_K2: 3
+  CONSENSUS_K3: 0
+
+[Phase 8] CHI2_5000
+  [CHI2_5000] tuning  X_train=(800, 5000)  X_valid=(350, 5000)
+  [CHI2_5000] best CV-AUC=0.9497  params={'n_estimators': 533, 'learning_rate': 0.021742028316854466, 'num_leaves': 58, 'min_child_samples': 5, 'reg_alpha': 0.12088520254644955, 'reg_lambda': 0.1912659025228682}
+  [CHI2_5000] valid AUC=0.8872 BAcc=0.7846 F1=0.6667 MCC=0.6429  TP=20 FP=6 TN=310 FN=14
+
+[Phase 8] CONSENSUS_K1
+  [CONSENSUS_K1] tuning  X_train=(800, 13)  X_valid=(350, 13)
+  [CONSENSUS_K1] best CV-AUC=0.8836  params={'n_estimators': 324, 'learning_rate': 0.05608176977280309, 'num_leaves': 51, 'min_child_samples': 24, 'reg_alpha': 0.8122933583055646, 'reg_lambda': 0.8696997914548711}
+  [CONSENSUS_K1] valid AUC=0.8046 BAcc=0.7883 F1=0.6176 MCC=0.5765  TP=21 FP=13 TN=303 FN=13
+
+[Phase 8] CONSENSUS_K2
+  [CONSENSUS_K2] tuning  X_train=(800, 3)  X_valid=(350, 3)
+  [CONSENSUS_K2] best CV-AUC=0.8156  params={'n_estimators': 153, 'learning_rate': 0.01000785526655113, 'num_leaves': 89, 'min_child_samples': 14, 'reg_alpha': 2.4932723409268265, 'reg_lambda': 4.630166978267847}
+  [CONSENSUS_K2] valid AUC=0.7383 BAcc=0.7342 F1=0.5574 MCC=0.5198  TP=17 FP=10 TN=306 FN=17
+
+[Phase 8] NO_SELECTION
+  [NO_SELECTION] tuning  X_train=(800, 100000)  X_valid=(350, 100000)
+  [NO_SELECTION] best CV-AUC=0.8618  params={'n_estimators': 350, 'learning_rate': 0.024224899764609547, 'num_leaves': 95, 'min_child_samples': 33, 'reg_alpha': 0.020418844213291164, 'reg_lambda': 0.022895728045733435}
+  [NO_SELECTION] valid AUC=0.8295 BAcc=0.7405 F1=0.5965 MCC=0.5749  TP=17 FP=6 TN=310 FN=17
+
+| label | n_features | auc | balanced_acc | accuracy | f1 | mcc | tp | fp | tn | fn | best_cv_auc |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHI2_5000 | 5000 | 0.8872 | 0.7846 | 0.9429 | 0.6667 | 0.6429 | 20 | 6 | 310 | 14 | 0.9497 |
+| CONSENSUS_K1 | 13 | 0.8046 | 0.7883 | 0.9257 | 0.6176 | 0.5765 | 21 | 13 | 303 | 13 | 0.8836 |
+| CONSENSUS_K2 | 3 | 0.7383 | 0.7342 | 0.9229 | 0.5574 | 0.5198 | 17 | 10 | 306 | 17 | 0.8156 |
+| NO_SELECTION | 100000 | 0.8295 | 0.7405 | 0.9343 | 0.5965 | 0.5749 | 17 | 6 | 310 | 17 | 0.8618 |
+
+[Phase 8] Total wall: 3.7 min

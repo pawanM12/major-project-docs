@@ -1,0 +1,31 @@
+
+[v2 eval] v2a_CONSENSUS_K1  (15 feats)
+  [v2a_CONSENSUS_K1] tuning  X_train=(800, 15)  X_valid=(350, 15)
+  [v2a_CONSENSUS_K1] best CV-AUC=0.8869  params={'n_estimators': 579, 'learning_rate': 0.0615553019908359, 'num_leaves': 77, 'min_child_samples': 10, 'reg_alpha': 0.8122933583055646, 'reg_lambda': 0.0035063405612992264}
+  [v2a_CONSENSUS_K1] valid AUC=0.7987 BAcc=0.7914 F1=0.6364 MCC=0.5989  TP=21 FP=11 TN=305 FN=13
+
+[v2 eval] v2a_CONSENSUS_K2  (3 feats)
+  [v2a_CONSENSUS_K2] tuning  X_train=(800, 3)  X_valid=(350, 3)
+  [v2a_CONSENSUS_K2] best CV-AUC=0.8156  params={'n_estimators': 153, 'learning_rate': 0.01000785526655113, 'num_leaves': 89, 'min_child_samples': 14, 'reg_alpha': 2.4932723409268265, 'reg_lambda': 4.630166978267847}
+  [v2a_CONSENSUS_K2] valid AUC=0.7383 BAcc=0.7342 F1=0.5574 MCC=0.5198  TP=17 FP=10 TN=306 FN=17
+
+[v2 eval] v2b_CONSENSUS_K1  (2827 feats)
+  [v2b_CONSENSUS_K1] tuning  X_train=(800, 2827)  X_valid=(350, 2827)
+  [v2b_CONSENSUS_K1] best CV-AUC=0.9378  params={'n_estimators': 594, 'learning_rate': 0.042768740756745145, 'num_leaves': 55, 'min_child_samples': 5, 'reg_alpha': 0.24435274111067193, 'reg_lambda': 0.37910434002822513}
+  [v2b_CONSENSUS_K1] valid AUC=0.8758 BAcc=0.7536 F1=0.6102 MCC=0.5833  TP=18 FP=7 TN=309 FN=16
+
+[v2 eval] v2b_CONSENSUS_K2  (694 feats)
+  [v2b_CONSENSUS_K2] tuning  X_train=(800, 694)  X_valid=(350, 694)
+  [v2b_CONSENSUS_K2] best CV-AUC=0.8906  params={'n_estimators': 459, 'learning_rate': 0.09963257694878354, 'num_leaves': 104, 'min_child_samples': 8, 'reg_alpha': 1.5548343405140392, 'reg_lambda': 0.701311508422508}
+  [v2b_CONSENSUS_K2] valid AUC=0.8049 BAcc=0.7299 F1=0.4865 MCC=0.4280  TP=18 FP=22 TN=294 FN=16
+
+| label | n_features | auc | balanced_acc | accuracy | f1 | mcc | tp | fp | tn | fn | best_cv_auc |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHI2_5000 | 5000 | 0.8872 | 0.7846 | 0.9429 | 0.6667 | 0.6429 | 20 | 6 | 310 | 14 | 0.9497 |
+| v1_CONSENSUS_K1 | 13 | 0.8046 | 0.7883 | 0.9257 | 0.6176 | 0.5765 | 21 | 13 | 303 | 13 | 0.8836 |
+| v2a_CONSENSUS_K1 | 15 | 0.7987 | 0.7914 | 0.9314 | 0.6364 | 0.5989 | 21 | 11 | 305 | 13 | 0.8869 |
+| v2a_CONSENSUS_K2 | 3 | 0.7383 | 0.7342 | 0.9229 | 0.5574 | 0.5198 | 17 | 10 | 306 | 17 | 0.8156 |
+| v2b_CONSENSUS_K1 | 2827 | 0.8758 | 0.7536 | 0.9343 | 0.6102 | 0.5833 | 18 | 7 | 309 | 16 | 0.9378 |
+| v2b_CONSENSUS_K2 | 694 | 0.8049 | 0.7299 | 0.8914 | 0.4865 | 0.4280 | 18 | 22 | 294 | 16 | 0.8906 |
+
+[Phase 7] Total wall: 0.7 min

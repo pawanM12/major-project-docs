@@ -1,0 +1,9 @@
+  v2b seed 42: 1065 features
+  v2b seed 123: 1185 features
+  v2b seed 456: 1334 features
+  Union (k=1):     2827
+  k=2 consensus:   694
+  k=3 consensus:   63
+  Mean pairwise J: 0.12904651392542177
+  Random baseline: 0.135675
+  Stability ratio: 0.9511419396913898

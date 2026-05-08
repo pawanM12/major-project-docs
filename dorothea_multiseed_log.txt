@@ -1,0 +1,117 @@
+  Phase 6: running seeds [42, 123, 456]  (decision: pilot_auc 0.7936 is 0.0934 below chi2_auc 0.8871 (delta -0.0934). Master autonomous rule (>0.01 below): run 2 additional seeds for 3-seed total to confirm wrapper-loses-to-filter result.)
+  max_iter (THDOA & CAMGWO) = 20
+  X_filtered=(800, 5000)
+  Reused pilot output as seed 42 result.
+  Reused seed 42; running remaining 2 seeds.
+
+=== Seed 123 starting at 19:40:10 ===
+  [19:40:10] === THDOA-CAMGWO (seed=123) on dense (800, 5000) ===
+  [19:40:10] Computing MI/SU on filtered space ...
+  [19:40:24]   MI computed in 14.4s  range=[0.0000,1.0000]
+  [19:40:24] [Stage 1] THDOA (20 agents x 20 iters)
+  [19:40:27]     THDOA  1/20 | fit=0.1459 | feat=1643
+  [19:40:29]     THDOA  2/20 | fit=0.1459 | feat=1648
+  [19:40:30]     THDOA  3/20 | fit=0.1459 | feat=1597
+  [19:40:32]     THDOA  4/20 | fit=0.1392 | feat=1652
+  [19:40:33]     THDOA  5/20 | fit=0.1392 | feat=1619
+  [19:40:35]     THDOA  6/20 | fit=0.1392 | feat=1671
+  [19:40:36]     THDOA  7/20 | fit=0.1392 | feat=1642
+  [19:40:38]     THDOA  8/20 | fit=0.1392 | feat=1666
+  [19:40:39]     THDOA  9/20 | fit=0.1392 | feat=1647
+  [19:40:41]     THDOA 10/20 | fit=0.1392 | feat=1666
+  [19:40:42]     THDOA 11/20 | fit=0.1392 | feat=1682
+  [19:40:44]     THDOA 12/20 | fit=0.1392 | feat=1642
+  [19:40:45]     THDOA 13/20 | fit=0.1392 | feat=1668
+  [19:40:47]     THDOA 14/20 | fit=0.1392 | feat=1595
+  [19:40:49]     THDOA 15/20 | fit=0.1392 | feat=1583
+  [19:40:50]     THDOA 16/20 | fit=0.1392 | feat=1675
+  [19:40:52]     THDOA 17/20 | fit=0.1392 | feat=1627
+  [19:40:53]     THDOA 18/20 | fit=0.1392 | feat=1610
+  [19:40:55]     THDOA 19/20 | fit=0.1392 | feat=1592
+  [19:40:57]     THDOA 20/20 | fit=0.1392 | feat=1609
+  [19:40:57]   Stage 1 done: fit=0.1392 feat=1595 time=32.9s
+  [19:40:57] [Stage 2] CAMGWO (3 x 7 wolves x 20 iters)
+  [19:40:59]     CAMGWO  1/20 | fit=0.1541 | feat=1642
+  [19:41:01]     CAMGWO  2/20 | fit=0.1541 | feat=1647
+  [19:41:02]     CAMGWO  3/20 | fit=0.1541 | feat=1646
+  [19:41:04]     CAMGWO  4/20 | fit=0.1541 | feat=1654
+  [19:41:07]     CAMGWO  5/20 | fit=0.1420 | feat=1678
+  [19:41:09]     CAMGWO  6/20 | fit=0.1420 | feat=1650
+  [19:41:10]     CAMGWO  7/20 | fit=0.1420 | feat=1642
+  [19:41:12]     CAMGWO  8/20 | fit=0.1420 | feat=1676
+  [19:41:13]     CAMGWO  9/20 | fit=0.1337 | feat=1230
+  [19:41:18]     CAMGWO 10/20 | fit=0.1337 | feat=1219
+  [19:41:19]     CAMGWO 11/20 | fit=0.1337 | feat=1233
+  [19:41:20]     CAMGWO 12/20 | fit=0.1337 | feat=1211
+  [19:41:22]     CAMGWO 13/20 | fit=0.1337 | feat=1193
+  [19:41:23]     CAMGWO 14/20 | fit=0.1337 | feat=1180
+  [19:41:27]     CAMGWO 15/20 | fit=0.1337 | feat=1161
+  [19:41:28]     CAMGWO 16/20 | fit=0.1337 | feat=1222
+  [19:41:29]     CAMGWO 17/20 | fit=0.1337 | feat=1210
+  [19:41:31]     CAMGWO 18/20 | fit=0.1337 | feat=1201
+  [19:41:32]     CAMGWO 19/20 | fit=0.1337 | feat=1207
+  [19:41:36]     CAMGWO 20/20 | fit=0.1337 | feat=1225
+  [19:41:36]   Stage 2 done: fit=0.1337 feat=1185 time=39.0s
+  [19:41:36] [Stage 3] Greedy pruning (2 passes, tol=0.001)
+  [19:41:36]     Pruning init: feat=1185  AUC=0.8265
+  [19:42:38]     Pruning pass 1: removed=1180  remaining=5  AUC=0.8311
+  [19:42:38]     Pruning pass 2: removed=0  remaining=5  AUC=0.8311
+  [19:42:38]   Stage 3 done: feat=5  CV-AUC=0.8311  time=62.1s
+=== Seed 123 complete in 2.5 min, selected 5 features, final CV-AUC 0.8311 ===
+
+=== Seed 456 starting at 19:42:38 ===
+  [19:42:38] === THDOA-CAMGWO (seed=456) on dense (800, 5000) ===
+  [19:42:38] Computing MI/SU on filtered space ...
+  [19:42:50]   MI computed in 12.1s  range=[0.0000,1.0000]
+  [19:42:50] [Stage 1] THDOA (20 agents x 20 iters)
+  [19:42:53]     THDOA  1/20 | fit=0.1513 | feat=1651
+  [19:42:55]     THDOA  2/20 | fit=0.1513 | feat=1592
+  [19:42:56]     THDOA  3/20 | fit=0.1513 | feat=1654
+  [19:42:58]     THDOA  4/20 | fit=0.1513 | feat=1637
+  [19:42:59]     THDOA  5/20 | fit=0.1513 | feat=1658
+  [19:43:01]     THDOA  6/20 | fit=0.1386 | feat=1650
+  [19:43:02]     THDOA  7/20 | fit=0.1386 | feat=1668
+  [19:43:04]     THDOA  8/20 | fit=0.1386 | feat=1641
+  [19:43:05]     THDOA  9/20 | fit=0.1386 | feat=1623
+  [19:43:07]     THDOA 10/20 | fit=0.1386 | feat=1652
+  [19:43:08]     THDOA 11/20 | fit=0.1386 | feat=1549
+  [19:43:10]     THDOA 12/20 | fit=0.1386 | feat=1613
+  [19:43:12]     THDOA 13/20 | fit=0.1363 | feat=1668
+  [19:43:13]     THDOA 14/20 | fit=0.1363 | feat=1681
+  [19:43:15]     THDOA 15/20 | fit=0.1363 | feat=1676
+  [19:43:16]     THDOA 16/20 | fit=0.1363 | feat=1683
+  [19:43:18]     THDOA 17/20 | fit=0.1363 | feat=1674
+  [19:43:19]     THDOA 18/20 | fit=0.1363 | feat=1640
+  [19:43:21]     THDOA 19/20 | fit=0.1363 | feat=1634
+  [19:43:22]     THDOA 20/20 | fit=0.1363 | feat=1668
+  [19:43:22]   Stage 1 done: fit=0.1363 feat=1633 time=32.2s
+  [19:43:22] [Stage 2] CAMGWO (3 x 7 wolves x 20 iters)
+  [19:43:24]     CAMGWO  1/20 | fit=0.1393 | feat=1655
+  [19:43:26]     CAMGWO  2/20 | fit=0.1367 | feat=1588
+  [19:43:27]     CAMGWO  3/20 | fit=0.1320 | feat=1462
+  [19:43:29]     CAMGWO  4/20 | fit=0.1320 | feat=1472
+  [19:43:32]     CAMGWO  5/20 | fit=0.1320 | feat=1468
+  [19:43:34]     CAMGWO  6/20 | fit=0.1320 | feat=1505
+  [19:43:36]     CAMGWO  7/20 | fit=0.1320 | feat=1483
+  [19:43:37]     CAMGWO  8/20 | fit=0.1320 | feat=1491
+  [19:43:39]     CAMGWO  9/20 | fit=0.1320 | feat=1491
+  [19:43:43]     CAMGWO 10/20 | fit=0.1320 | feat=1467
+  [19:43:45]     CAMGWO 11/20 | fit=0.1209 | feat=1363
+  [19:43:46]     CAMGWO 12/20 | fit=0.1209 | feat=1333
+  [19:43:48]     CAMGWO 13/20 | fit=0.1209 | feat=1387
+  [19:43:50]     CAMGWO 14/20 | fit=0.1209 | feat=1339
+  [19:43:53]     CAMGWO 15/20 | fit=0.1209 | feat=1344
+  [19:43:54]     CAMGWO 16/20 | fit=0.1209 | feat=1436
+  [19:43:56]     CAMGWO 17/20 | fit=0.1209 | feat=1364
+  [19:43:57]     CAMGWO 18/20 | fit=0.1209 | feat=1376
+  [19:43:58]     CAMGWO 19/20 | fit=0.1209 | feat=1353
+  [19:44:02]     CAMGWO 20/20 | fit=0.1209 | feat=1346
+  [19:44:02]   Stage 2 done: fit=0.1209 feat=1334 time=39.4s
+  [19:44:02] [Stage 3] Greedy pruning (2 passes, tol=0.001)
+  [19:44:02]     Pruning init: feat=1334  AUC=0.8481
+  [19:45:35]     Pruning pass 1: removed=1328  remaining=6  AUC=0.8523
+  [19:45:36]     Pruning pass 2: removed=0  remaining=6  AUC=0.8523
+  [19:45:36]   Stage 3 done: feat=6  CV-AUC=0.8523  time=93.8s
+=== Seed 456 complete in 3.0 min, selected 6 features, final CV-AUC 0.8523 ===
+
+[Phase 6] Total wall: 5.4 min for 3 seeds

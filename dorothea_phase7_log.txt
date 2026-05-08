@@ -1,0 +1,12 @@
+  Completed seeds: [42, 123, 456]
+  seed 42: 5 features
+  seed 123: 5 features
+  seed 456: 6 features
+
+  Unique features (union):     13
+  Selected in >=2 seeds (k=2): 3
+  Selected in >=3 seeds (k=3): 0
+  Mean pairwise Jaccard:        0.1111111111111111
+  Random baseline Jaccard:      0.000534
+  Stability ratio:              208.2222222222222
+  Saved dorothea_consensus_stats.json + k* files

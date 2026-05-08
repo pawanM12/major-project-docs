@@ -1,0 +1,36 @@
+============================================================
+Phase 4: Programmatic test
+============================================================
+
+[predict] B3DB:
+  [b3db] 10/10 match, batch latency 17.0 ms (1.7 ms/sample)
+
+[predict] Ames:
+  [ames] 10/10 match, batch latency 11.8 ms (1.2 ms/sample)
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+
+[predict] Dorothea:
+  [dorothea] 6/8 match, batch latency 145.9 ms (18.2 ms/sample)
+
+[streamlit] launching app ...
+  ready (port 8501): True
+  homepage_ok: True
+  log has Traceback: False
+  log has 'Error' substring: False
+
+============================================================
+TEST SUMMARY
+============================================================
+  [PASS] 1. App launches & port 8501 open
+  [PASS] 2. Homepage responds (HTML body returned)
+  [PASS] 3. Dropdown sizes 8-10 (b3db=10, ames=10, dorothea=8)
+  [PASS] 4. B3DB predict <2s (avg 1.7 ms/sample)
+  [PASS] 5. Ames predict <2s (avg 1.2 ms/sample)
+  [PASS] 6. Dorothea predict <2s (avg 18.2 ms/sample)
+  [PASS] 7. B3DB matches >= 6/10 (10/10)
+  [PASS] 8. Ames matches >= 6/10 (10/10)
+  [PASS] 9. Dorothea matches >= 5/8 (6/8, stacking=True)
+  [PASS] 10. No traceback in streamlit log
+
+  TOTAL: 10 pass, 0 fail

@@ -1,0 +1,93 @@
+{
+  "results": [
+    {
+      "label": "CHI2_5000",
+      "n_features": 5000,
+      "auc": 0.8871928518242741,
+      "accuracy": 0.9428571428571428,
+      "balanced_acc": 0.7846239761727476,
+      "f1": 0.6666666666666666,
+      "mcc": 0.6428731651908032,
+      "tp": 20,
+      "fp": 6,
+      "tn": 310,
+      "fn": 14,
+      "best_cv_auc": 0.9497084131290564,
+      "best_params": {
+        "n_estimators": 533,
+        "learning_rate": 0.021742028316854466,
+        "num_leaves": 58,
+        "min_child_samples": 5,
+        "reg_alpha": 0.12088520254644955,
+        "reg_lambda": 0.1912659025228682
+      }
+    },
+    {
+      "label": "CONSENSUS_K1",
+      "n_features": 13,
+      "auc": 0.8045886075949367,
+      "accuracy": 0.9257142857142857,
+      "balanced_acc": 0.7882539091586002,
+      "f1": 0.6176470588235294,
+      "mcc": 0.5765078183172003,
+      "tp": 21,
+      "fp": 13,
+      "tn": 303,
+      "fn": 13,
+      "best_cv_auc": 0.883550222541405,
+      "best_params": {
+        "n_estimators": 324,
+        "learning_rate": 0.05608176977280309,
+        "num_leaves": 51,
+        "min_child_samples": 24,
+        "reg_alpha": 0.8122933583055646,
+        "reg_lambda": 0.8696997914548711
+      }
+    },
+    {
+      "label": "CONSENSUS_K2",
+      "n_features": 3,
+      "auc": 0.7383190618019361,
+      "accuracy": 0.9228571428571428,
+      "balanced_acc": 0.7341772151898734,
+      "f1": 0.5573770491803278,
+      "mcc": 0.519845739962842,
+      "tp": 17,
+      "fp": 10,
+      "tn": 306,
+      "fn": 17,
+      "best_cv_auc": 0.8156361935666915,
+      "best_params": {
+        "n_estimators": 153,
+        "learning_rate": 0.01000785526655113,
+        "num_leaves": 89,
+        "min_child_samples": 14,
+        "reg_alpha": 2.4932723409268265,
+        "reg_lambda": 4.630166978267847
+      }
+    },
+    {
+      "label": "NO_SELECTION",
+      "n_features": 100000,
+      "auc": 0.8294862248696948,
+      "accuracy": 0.9342857142857143,
+      "balanced_acc": 0.740506329113924,
+      "f1": 0.5964912280701754,
+      "mcc": 0.5749124463176365,
+      "tp": 17,
+      "fp": 6,
+      "tn": 310,
+      "fn": 17,
+      "best_cv_auc": 0.8617820601482428,
+      "best_params": {
+        "n_estimators": 350,
+        "learning_rate": 0.024224899764609547,
+        "num_leaves": 95,
+        "min_child_samples": 33,
+        "reg_alpha": 0.020418844213291164,
+        "reg_lambda": 0.022895728045733435
+      }
+    }
+  ],
+  "wall_clock_s": 221.9774100780487
+}

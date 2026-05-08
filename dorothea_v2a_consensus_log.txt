@@ -1,0 +1,9 @@
+  v2a seed 42: 5 features
+  v2a seed 123: 7 features
+  v2a seed 456: 6 features
+  Union (k=1):     15
+  k=2 consensus:   3
+  k=3 consensus:   0
+  Mean pairwise J: 0.10437710437710439
+  Random baseline: 0.000600
+  Stability ratio: 173.8574635241302

@@ -1,0 +1,81 @@
+{
+  "metrics": {
+    "PILOT_OURS": {
+      "label": "PILOT_OURS",
+      "n_features": 5,
+      "auc": 0.7936057334326135,
+      "accuracy": 0.9257142857142857,
+      "balanced_acc": 0.7882539091586002,
+      "f1": 0.6176470588235294,
+      "mcc": 0.5765078183172003,
+      "tp": 21,
+      "fp": 13,
+      "tn": 303,
+      "fn": 13,
+      "best_cv_auc": 0.8489813854310743,
+      "best_params": {
+        "n_estimators": 207,
+        "learning_rate": 0.025210806298029406,
+        "num_leaves": 127,
+        "min_child_samples": 10,
+        "reg_alpha": 1.6887164881552477,
+        "reg_lambda": 4.74911531399856
+      }
+    },
+    "CHI2_5000": {
+      "label": "CHI2_5000",
+      "n_features": 5000,
+      "auc": 0.8870532390171257,
+      "accuracy": 0.94,
+      "balanced_acc": 0.7830416976917349,
+      "f1": 0.6557377049180327,
+      "mcc": 0.628319115750001,
+      "tp": 20,
+      "fp": 7,
+      "tn": 309,
+      "fn": 14,
+      "best_cv_auc": 0.9416326426570203,
+      "best_params": {
+        "n_estimators": 589,
+        "learning_rate": 0.037654647628178245,
+        "num_leaves": 61,
+        "min_child_samples": 5,
+        "reg_alpha": 0.23127954764067898,
+        "reg_lambda": 0.41418089811771597
+      }
+    },
+    "NO_SELECTION": {
+      "label": "NO_SELECTION",
+      "n_features": 100000,
+      "auc": 0.8213886820551005,
+      "accuracy": 0.9342857142857143,
+      "balanced_acc": 0.740506329113924,
+      "f1": 0.5964912280701754,
+      "mcc": 0.5749124463176365,
+      "tp": 17,
+      "fp": 6,
+      "tn": 310,
+      "fn": 17,
+      "best_cv_auc": 0.852717487675994,
+      "best_params": {
+        "n_estimators": 287,
+        "learning_rate": 0.17254716573280354,
+        "num_leaves": 97,
+        "min_child_samples": 32,
+        "reg_alpha": 0.003776663327107336,
+        "reg_lambda": 0.0037758875456826873
+      }
+    }
+  },
+  "decision": {
+    "go": true,
+    "n_seeds": 3,
+    "rationale": "pilot_auc 0.7936 is 0.0934 below chi2_auc 0.8871 (delta -0.0934). Master autonomous rule (>0.01 below): run 2 additional seeds for 3-seed total to confirm wrapper-loses-to-filter result.",
+    "phase5_subrule_decision": {
+      "go": false,
+      "n_seeds": 0,
+      "rationale": "pilot_auc 0.7936 < chi2_auc 0.8871 - 0.015 -> abort wrapper, write failure report"
+    }
+  },
+  "wall_clock_s": 138.42508697509766
+}

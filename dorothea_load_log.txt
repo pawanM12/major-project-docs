@@ -1,0 +1,22 @@
+[Phase 1] Loading Dorothea (started 19:27:17)
+  y_train: shape=(800,), positives=78, classes=[0, 1]
+  y_valid: shape=(350,), positives=34, classes=[0, 1]
+  Parsing dorothea_data/dorothea_train.data ...
+  Parsing dorothea_data/dorothea_valid.data ...
+
+[VERIFICATION]
+  X_train shape: (800, 100000)  (expect (800, 100000))
+  X_valid shape: (350, 100000)  (expect (350, 100000))
+  Train positives: 78  (expect 78)
+  Valid positives: 34  (expect 34)
+  X_train density: 0.9097%  (727760 nonzeros)
+  X_valid density: 0.9079%  (317752 nonzeros)
+  X_train memory (sparse): 3.64 MB
+  X_valid memory (sparse): 1.59 MB
+  Train empty rows: 0  Valid empty rows: 0
+  Active train features (>=1 nonzero): 88119 / 100000
+  Real active: 44009 / 50000
+  Probe active: 44110 / 50000
+
+  Saved to dorothea_data_loaded.npz  (5.24 MB)
+[Phase 1] Done in 0.4s

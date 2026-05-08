@@ -1,0 +1,25 @@
+
+[b3db] loading b3db_preprocessed.csv ...
+[b3db] saved demo_b3db_samples.csv shape=(10, 1331)
+[b3db] true_label counts: {0: 5, 1: 5}
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[b3db] verify proba on first sample = 0.0097  (true_label=0)
+
+[ames] loading ames_preprocessed.csv ...
+[ames] saved demo_ames_samples.csv shape=(10, 1283)
+[ames] true_label counts: {1: 5, 0: 5}
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[ames] verify proba on first sample = 0.9907  (true_label=1)
+
+[dorothea] loading data + model bundle ...
+[dorothea] X_valid (350, 100000), y_valid pos=34/350
+[dorothea] k1 indices: (6393,)
+[dorothea] valid pos 34  neg 316
+[dorothea] X_samples (8, 6393)
+[dorothea] saved demo_dorothea_samples_X.npy + demo_dorothea_samples_meta.csv
+[dorothea] true_label counts: {1: 4, 0: 4}
+/Users/moodambailpawan/miniconda3/lib/python3.12/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+[dorothea] verify proba on first sample = 0.3597  (true_label=1)
